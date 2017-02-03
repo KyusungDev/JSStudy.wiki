@@ -93,7 +93,7 @@ ECMAScript에서는 이러한 링크를 **암묵적 프로토타입 링크(impli
     Person.prototype = { country: 'Korea' };
     console.log(Person.prototype.constructor); // Object()
 
-    var bar = new Person('bar);
+    var bar = new Person('bar');
     console.log(foo.country); // undefined
     console.log(bar.country); // Korea
     console.log(foo.constructor); // Person(name)
