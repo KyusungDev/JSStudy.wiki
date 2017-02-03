@@ -73,8 +73,8 @@
         > ECMA 표준에서는 함수 객체의 부모 역할을 하는 프로토 타입 객체를 **Function.prototype 객체**라고 하며,
         이것 역시 함수 객체라고 정의하고 있다.
         
-        + 함수 객체의 부모( Internal Property [[Prototype]] ) > Function.prototype 객체 (함수 객체)  
-        + Function.prototype의 부모 ( Internal Property [[Prototype]] ) > Object.prototype 객체
+        + 함수 객체의 부모( Internal Property `[[Prototype]]` ) > Function.prototype 객체 (함수 객체)  
+        + Function.prototype의 부모 ( Internal Property `[[Prototype]]` ) > Object.prototype 객체
 
         + ECMAScript 명세에는 Function.prototype 객체가 가져야 하는 프로퍼티들을 다음과 같이 기술하고 있다.
             1. constructor 프로퍼티
