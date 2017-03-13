@@ -77,9 +77,9 @@ function 함수이름([매개변수1, 매개변수2, ... ) {
 return은 함수를 빠져나오는 용도로도 사용 가능
 
 **함수 이름 만들 때 주의 사항**
-1 숫자로 시작하면 안되요
-2 대소문자 구분
-3 낙타표기법
++ 숫자로 시작하면 안되요
++ 대소문자 구분
++ 낙타표기법
 
 [Airbnb JavaScript 스타일 가이드 Naming Conventions](https://github.com/tipjs/javascript-style-guide#22.1)
 
