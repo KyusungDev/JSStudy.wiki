@@ -1,6 +1,5 @@
 
 ## 반복문
----
 특정 구문을 여러번 반복해서 실행할 때 사용하는 자바스크립트 제어문
 
 자바스크립트에서 제공하는 반복문 종류
@@ -21,7 +20,6 @@ while문 사용분야
 
 
 ## 함수
----
 특정 기능을 하는 구문을 독립된 부품으로 만들어 재사용하고자 할 때 사용하는 문법
 
 **함수 관련 내용**
@@ -41,7 +39,7 @@ function 키워드 사용
 
 > **냄새 나는 코드(Code smell)**
 > 문제를 일으킬 가능성이 있는 프로그램 소스 코드의 증상을 가리키능 용어
-> Kent Back의 책 Refactoring 에서 사용됨. [참조](https://ko.wikipedia.org/wiki/%EC%BD%94%EB%93%9C_%EC%8A%A4%EB%A9%9C)
+> Kent Back의 책 Refactoring 에서 사용됨. [참조](https://ko.wikipedia.org/wiki/%EC%BD%94%EB%93%9C_%EC%8A%A4%EB%A9%9C)  
 > [리팩토링 책에서 정의한 code semll](https://wikidocs.net/597)
 
 function 함수 이름 {
