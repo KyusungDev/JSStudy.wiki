@@ -16,7 +16,7 @@ while문 사용분야
 + 무한루프나 특정 조건에 만족할 때까지 반복해야 하는 경우
 + 주로 파일 읽고 쓰기에 많이 사용
 
-[참고 코드](https://jsbin.com/cetapujuca/edit?html,js,console,output)
+[참고 코드](https://jsbin.com/cetapujuca/edit?html,js,console,output)  
 [문제](http://www.geeksforgeeks.org/changeadd-only-one-character-and-print-exactly-20-times/)
 
 
@@ -90,12 +90,12 @@ return은 함수를 빠져나오는 용도로도 사용 가능
 중복코드 제거 및 코드 재사용성
 구조 나누기
 
-[함수를 잘 만드는 방법](http://guslabview.tistory.com/90)
+[함수를 잘 만드는 방법](http://guslabview.tistory.com/90)  
 [소프트웨어 공학센터 클린코드 Part 1 (PDF 다운로드)](https://drive.google.com/open?id=0B5mjQwLW3aPEbzA1aGhpY1lGVkU)
 
 
 
 
 ### 참조 사이트
-[반복문의 종류](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Loops_and_iteration)
+[반복문의 종류](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Loops_and_iteration)  
 [For...of와 for...in의 차이](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Statements/for...of)
