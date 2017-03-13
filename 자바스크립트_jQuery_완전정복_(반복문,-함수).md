@@ -36,17 +36,17 @@ while문 사용분야
 + 함수 이름
 + {} 함수 영역
 + 함수이름() 으로 함수 호출
-
-> **냄새 나는 코드(Code smell)**
-> 문제를 일으킬 가능성이 있는 프로그램 소스 코드의 증상을 가리키능 용어
-> Kent Back의 책 Refactoring 에서 사용됨. [참조](https://ko.wikipedia.org/wiki/%EC%BD%94%EB%93%9C_%EC%8A%A4%EB%A9%9C)  
-> [리팩토링 책에서 정의한 code semll](https://wikidocs.net/597)
-
 ```js
 function 함수 이름 {
 	여러개의 변수+연산자+형변환+조건문+반복문을 활용해 만들어진 특정 기능을 하는 구문
 }
 ```
+> **냄새 나는 코드(Code smell)**
+> 문제를 일으킬 가능성이 있는 프로그램 소스 코드의 증상을 가리키능 용어
+> Kent Back의 책 Refactoring 에서 사용됨. [참조](https://ko.wikipedia.org/wiki/%EC%BD%94%EB%93%9C_%EC%8A%A4%EB%A9%9C)  
+> [리팩토링 책에서 정의한 code semll](https://wikidocs.net/597)
+
+
 **지역변수 vs 전역변수**
 + 전역변수 : 전역에서 사용하는 데이터를 담는 변수, 어디서든 접근해서 사용 가능
 + 지역변수 : 특정 영역에서만 사용할 수 있는 변수, 주로 함수 내부에 만들어지는 변수
