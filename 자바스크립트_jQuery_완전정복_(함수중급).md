@@ -2,7 +2,7 @@
 ### 변수와 함수와의 관계
 **1. 변수에 함수 저장하기**  
 함수도 변수에 넣을 수 있는 데이터 값이다.
-```js
+```javascript
 function hello(name) { };
 var func = hello;
 ```
