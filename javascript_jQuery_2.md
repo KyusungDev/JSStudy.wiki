@@ -2,14 +2,14 @@
 ### 변수와 함수와의 관계
 **1. 변수에 함수 저장하기**  
 함수도 변수에 넣을 수 있는 데이터 값이다.
-```js
+```javascript
 function hello(name) { };
 var func = hello;
 ```
 
 **2. 매개변수 값으로 함수 사용하기**  
 매개변수 역시 변수이기 때문에 매개변수 값으로 함수를 사용할 수 있다.
-```js
+```javascript
 function hello(name) { };
 function execute(func) {
 	func();
@@ -40,7 +40,7 @@ excute(hello);
 '값 자체'라고 이해하면된다.
 (함수 리터럴의 경우 함수 값 자체, 문자 리터럴은 문자 값 자체)
 
-```js
+```javascript
 var v = 12 // 숫자 12
 var v = 1.2 // 숫자 1.2
 var v = "hello world" // 문자열
@@ -56,13 +56,13 @@ var v = [1,2,3,4,5] // 배열 초기자
 
 **2. 함수 리터럴이란?**  
 함수 역시 리터럴 방식으로 함수를 만드는 방법을 제공한다.
-```js
+```javascript
 var hello = function(name) { };
 ```
 
 **익명함수**  
 함수 리터럴 방식으로 만들어진 이름없는 함수를 말한다.
-```js
+```javascript
 // Anonymous
 var sum = function(num1, num2) {
   return num1 + num2;
@@ -86,7 +86,7 @@ https://learn.javascript.info/function-object
 
 **3. 함수 정의 방법 4가지**  
 + function 키워드를 이용하는 방법
-```js
+```javascript
 function 함수이름([매개변수1,...]) {
 	return 반환값;
 }
@@ -98,13 +98,13 @@ var 변수이름 = function ([매개변수1,...]) {
 }
 ```
 + Function 객체를 이용하는 방법
-```js
+```javascript
 var 함수이름 = new Function([매개변수1,...]) {
 	return 반환값;
 }
 ```
 + 익명 함수 확장을 이용해 정의하는 방법
-```js
+```javascript
 (function ([매개변수1,...]) {
 	return 반환값;
 })
@@ -133,25 +133,25 @@ var 함수이름 = new Function([매개변수1,...]) {
 
 **콜백함수의 사용 방법**
 + 이벤트 리스너로 사용
-```js
+```javascript
 $("#btnStart").click(function() {
 	alert("클릭되었습니다.");
 }
 ```
 + 타이머 실행 함수로 사용
-```js
+```javascript
 setInterval(function() {
 	alert("1초마다 한번씩 실행되요");
 }
 ```
 + Ajax 결과값을 받을 때 사용
-```js
+```javascript
 $.get("http://www.webdongne.com/test.php", function() {
 	alert("정상적으로 서버 통신");
 }
 ```
 + jQuery 애니메이션 완료
-```js
+```javascript
 $("#target").animate({
 	left:100,
 	opacity:1
