@@ -3,8 +3,8 @@
 **1. 변수에 함수 저장하기**  
 함수도 변수에 넣을 수 있는 데이터 값이다.
 ```js
-    function hello(name) { };
-    var func = hello;
+function hello(name) { };
+var func = hello;
 ```
 
 **2. 매개변수 값으로 함수 사용하기**  
