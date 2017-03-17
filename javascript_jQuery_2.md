@@ -99,7 +99,7 @@ var 변수이름 = function ([매개변수1,...]) {
 ```
 + Function 객체를 이용하는 방법
 ```js
-vvar 함수이름 = new Function([매개변수1,...]) {
+var 함수이름 = new Function([매개변수1,...]) {
 	return 반환값;
 }
 ```
