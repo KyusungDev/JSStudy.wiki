@@ -31,7 +31,7 @@ excute(hello);
 
 [1급 함수](https://goo.gl/wrmVqh)  
 [1급 객체](https://goo.gl/zLqrkC)  
-
+[함수가 1급 객체인것이 중요한 이유](http://bestalign.github.io/2015/10/18/first-class-object/)
 ### 함수 리터럴과 익명 함수
 
 **1. 리터럴이란?**  
