@@ -107,7 +107,7 @@ var 함수이름 = new Function([매개변수1,...]) {
 ```javascript
 (function ([매개변수1,...]) {
 	return 반환값;
-})
+})();
 ```
 > 재사용이 아닌 다른 함수간의 충돌을 막기 위해서 사용  
 > [IIFE (Immediately-invoked function expression)](http://chanlee.github.io/2014/01/11/understand-javascript-iife/)
