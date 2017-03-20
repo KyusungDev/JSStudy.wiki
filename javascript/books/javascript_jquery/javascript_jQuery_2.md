@@ -76,8 +76,8 @@ var sum = function(num1, num2) {
 [일반함수 vs 이름있는 함수 선언](https://goo.gl/DN9PBQ)  
 [일반함수 vs 이름있는 함수 사용](https://goo.gl/vOq4Ee)
 
-![](javascript_jquery_basic_2_1.png)
-![](javascript_jquery_basic_2_2.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/javascript_jquery/javascript_jquery_basic_2_1.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/javascript_jquery/javascript_jquery_basic_2_2.png)
 
 ### 참조  
 https://www.bryanbraun.com/2014/11/27/every-possible-way-to-define-a-javascript-function/  
