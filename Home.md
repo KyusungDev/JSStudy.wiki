@@ -4,5 +4,5 @@ JavaScript 스터디
 + 자바스크립트 jQuery 완전정복 [#1](javascript_jquery_1) [#2](javascript_jquery_2)
 
 기타
-+ 크롬 동적 디버깅
++ 크롬 동적 디버깅(크롬 동적 디버깅)
 
