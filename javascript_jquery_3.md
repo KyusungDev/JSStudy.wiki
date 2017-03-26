@@ -22,7 +22,7 @@ setTimeout()과 setInterval()는 같은 ID 공간을 공유하기 때문에, cle
 ## Math
 Math 객체는 수학적인 상수들과 함수들을 위한 프로퍼티들과 메서드들을 가지는 내장객체이다.
 
-### 1) Math.max()
+### Math.max()
 max() 함수는 가장 큰 수를 반환한다.
 
 ```js
@@ -34,7 +34,7 @@ Math.max(-10, -20); // -10
 Math.max(-10, 20);  //  20
 ```
 
-### 2) Math.min()
+### Math.min()
 min() 함수는 가장 작은 수를 반환한다.
 
 ```js
@@ -45,7 +45,7 @@ Math.min(5, 10); // 5
 Math.min(0, 150, 30, 20, 38);  // 0
 ```
 
-### 3) Math.random()
+### Math.random()
 random() 함수는 0(포함)과 1(불포함)사이의 랜덤한 숫자를 반환한다.
 ```
 0.9155385791155863
@@ -61,7 +61,7 @@ Math.floor(Math.random() * (max - min)) + min;
 
 [Math.Random()](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Math/random)
 
-### 4) Math.pow()
+### Math.pow()
 pow() 함수는 지정한 값의 거듭제곱의 결과를 반환한다.
 
 ```js
@@ -73,7 +73,7 @@ Math.pow(-3, 3); // -27
 Math.pow(2, 4);  // 16
 ```
 
-### 5) Math.sqrt()
+### Math.sqrt()
 sqrt() 함수는 지정한 값의 제곱근 결과를 반환한다.
 ```js
 Math.sqrt(x)
@@ -82,3 +82,81 @@ Math.sqrt(x)
 Math.sqrt(9);   // 3
 Math.sqrt(64);  // 8
 ```
+## String
+### length
+length 프로퍼티는 문자열의 길이를 반환한다.
+```js
+var str = "Hello World!";
+var n = str.length; // 12
+```
+
+### concat
+concat()은 2개 혹은 더 많은 문자열들을 결합하고, 결합한 새로운 문자열을 반환한다.
+```js
+str.concat(string2, string3[, ..., stringN])
+```
+```js
+var hello = 'Hello, ';
+console.log(hello.concat('Kevin', ' have a nice day.'));
+```
+
+### replace
+replace()는 어떤 패턴에 일치하는 부분이 교체된 새로운 문자열을 반환한다.
+```js
+str.replace(regexp|substr, newSubStr|function)
+```
+```js
+var str = "Mr Blue has a blue house and a blue car";
+var res = str.replace(/blue/g, "red"); // Mr Blue has a red house and a red car.
+```
+
+### split
+split()는 문자열을 배열로 분할하여 새로운 배열로 반환한다.
+```js
+string.split(separator, limit)
+```
+```js
+var str = "How are you doing today?";
+var res = str.split(""); // H,o,w, ,a,r,e, ,y,o,u, ,d,o,i,n,g, ,t,o,d,a,y,?
+
+var str = "How are you doing today?";
+var res = str.split(" ", 3); // How,are,you
+```
+
+### indexOf 
+indexOf는 문자열에 지정된 값이 처음 나타나는 위치를 반환한다.
+
+```js
+string.indexOf(searchvalue, start)
+```
+```js
+var str = "Hello world, welcome to the universe.";
+var n = str.indexOf("e"); // 1
+
+var str = "Hello world, welcome to the universe.";
+var n = str.indexOf("e", 5); 14
+```
+
+### slice
+slice()는 문자열의 일부를 새로운 문자열을 만들어 반환한다.
+```js
+string.slice(start, end)
+```
+```js
+var str = "Hello world!";
+var res = str.slice(3, 8); // lo wo
+```
+
+### substring
+### substr
+
+[Using Slice(), Substring(), And Substr() In Javascript](https://www.bennadel.com/blog/2159-using-slice-substring-and-substr-in-javascript.htm)
+
+
+## Date
+## Array
+
+
+여기서 용어 "global objects" (또는 표준 내장 객체)는 전역 객체(global object)와 혼동되어서는 안됩니다. 여기 표준 내장 객체(global objects)는 전역 스코프(범위, scope) 내 객체들을 말(참조)합니다 (단 ECMAScript 5 엄격(strict) 모드가 사용되지 않은 경우에만; 그 경우에는 undefined를 반환). 전역 객체(global object) 자체는 전역 스코프에서 this 연산자를 사용하여 액세스될 수 있습니다. 사실, 전역 스코프는 상속된 속성(이 있는 경우) 포함 전역 객체(global object)의 속성으로 구성됩니다.
+
+[자바스크립트 내장 객체](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects)
