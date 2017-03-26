@@ -134,7 +134,7 @@ var str = "Hello world, welcome to the universe.";
 var n = str.indexOf("e"); // 1
 
 var str = "Hello world, welcome to the universe.";
-var n = str.indexOf("e", 5); 14
+var n = str.indexOf("e", 5); // 14
 ```
 
 ### slice
