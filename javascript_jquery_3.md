@@ -22,6 +22,27 @@ setTimeout()과 setInterval()는 같은 ID 공간을 공유하기 때문에, cle
 ## [Math](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Math)
 Math 객체는 수학적인 상수들과 함수들을 위한 프로퍼티들과 메서드들을 가지는 내장객체이다.
 
+MDN에 Math 객체에 대해 아래와 같은 내용이 있다.
+> **다른 전역 객체들과 달리, Math는 생성자가 아니다. Math 객체의 모든 프로퍼티와 메서드는 정적(static) 하다.** 
+
++ Math에 생성자가 없는 이유?  
+Math 객체에 생성자가 없는이유는 ECMAScript의 규격이다.  
+Math 객체는 [[Construct]]를 내부 프로퍼티로 가질수 없고 new 연산자로 Math 객체를 생성자로 사용할 수 없다고 명시되어있다.  
+[ECMA-262](http://www.ecma-international.org/ecma-262/5.1/#sec-15.8)  
+
++ 왜 생성자를 사용할수 없는가?  
+new 연산자로 객체의 인스턴스를 생성하는 경우 생성자 함수를 작성하여야 하는데, Math는 생성자 함수가 아니라 미리 선언해놓은
+객체이기 때문에 생성자 함수가 없으므로 new 연산자를 사용할 수 없다.  
+```js
+var math = {
+  PI : 3.141592
+}
+var mt = new math; // math is not a constructor
+```
+[new operator](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Operators/new)    
+[Not_a_constructor](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Errors/Not_a_constructor)  
+[Math isn't a constructor but it has](http://stackoverflow.com/questions/40751661/math-isnt-a-constructor-but-it-has)  
+
 
 ### Math.max()
 max() 함수는 가장 큰 수를 반환한다.
