@@ -180,3 +180,31 @@ var res = str.slice(3, 8); // lo wo
 ## [Array](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
 [자바스크립트 내장 객체](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects)
+
+## == vs. ===
+아래는 Douglas Crockford의 JavasScript: The Good Parts에 내용이다.
+
+자바스크립트는 두개의 비교 연산자가 있다. `===`/`!==` 그리고 사악한 쌍인 `==`/`!=`가 있다.
+`===`/`!==`는 당신이 기대한 것대로 동작한다. 만약 두 피연산자가 동일한 값과 동일한 타입을 갖는 경우 `===`는
+true를 생성하고, `!==`는 false를 생성한다. 사악한 쌍인 `==`/`!=`는 서로 같은 타입일때는 올바르게 동작하지만,  
+타입이 다를때는 값을 강요하려고 한다. 그것들이 동작하는 규칙은 복잡하고 기억하기가 어렵다.  
+다음에 흥미로운 사례가 있다.  
+```js
+'' == '0'           // false
+0 == ''             // true
+0 == '0'            // true
+
+false == 'false'    // false
+false == '0'        // true
+
+false == undefined  // false
+false == null       // false
+null == undefined   // true
+
+' \t\r\n ' == 0     // true
+```
+나의 충고는 사악한 쌍을 사용하지말고 항상 `===`/`!==`를 사용하라는 것이다.
+위에서 표시된 모든 비교 상황에서 `===` 연산자는 false를 생성한다.
+
+
+
