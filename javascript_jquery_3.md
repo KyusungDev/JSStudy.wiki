@@ -27,7 +27,7 @@ MDN에 Math 객체에 대해 아래와 같은 내용이 있다.
 
 + Math에 생성자가 없는 이유?  
 Math 객체에 생성자가 없는이유는 ECMAScript의 규격이다.  
-Math 객체는 [[Construct]]를 내부 프로퍼티로 가질수 없고 new 연산자로 Math 객체를 생성자로 사용할 수 없다고 명시되어있다.  
+Math 객체는 `[[Construct]]` 를 내부 프로퍼티로 가질수 없고 new 연산자로 Math 객체를 생성자로 사용할 수 없다고 명시되어있다.  
 [ECMA-262](http://www.ecma-international.org/ecma-262/5.1/#sec-15.8)  
 
 + 왜 생성자를 사용할수 없는가?  
