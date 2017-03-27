@@ -19,8 +19,9 @@ setTimeout()과 setInterval()는 같은 ID 공간을 공유하기 때문에, cle
 [타이머 응용 예제](https://goo.gl/a26HQj)  
 [타이머 클로저로 동작하기](https://goo.gl/ZS4cdd)   
 
-## Math
+## [Math](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Math)
 Math 객체는 수학적인 상수들과 함수들을 위한 프로퍼티들과 메서드들을 가지는 내장객체이다.
+
 
 ### Math.max()
 max() 함수는 가장 큰 수를 반환한다.
@@ -153,10 +154,8 @@ var res = str.slice(3, 8); // lo wo
 [Using Slice(), Substring(), And Substr() In Javascript](https://www.bennadel.com/blog/2159-using-slice-substring-and-substr-in-javascript.htm)
 
 
-## Date
-## Array
+## [Date](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Date)
 
-
-여기서 용어 "global objects" (또는 표준 내장 객체)는 전역 객체(global object)와 혼동되어서는 안됩니다. 여기 표준 내장 객체(global objects)는 전역 스코프(범위, scope) 내 객체들을 말(참조)합니다 (단 ECMAScript 5 엄격(strict) 모드가 사용되지 않은 경우에만; 그 경우에는 undefined를 반환). 전역 객체(global object) 자체는 전역 스코프에서 this 연산자를 사용하여 액세스될 수 있습니다. 사실, 전역 스코프는 상속된 속성(이 있는 경우) 포함 전역 객체(global object)의 속성으로 구성됩니다.
+## [Array](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Array)
 
 [자바스크립트 내장 객체](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects)
