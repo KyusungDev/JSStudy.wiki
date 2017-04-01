@@ -5,14 +5,14 @@
 어떠한 변수가 스코프안에 선언되어 있으면 해당 스코프 안에서는 변수에 접근해서 읽거나 쓸수 있고,
 스코프 밖에서는 해당 변수에 접근할 수 없다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript_1_1.png)  
+![](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_1.png)  
 
 ### 스코프의 함정
 [스코프 생성시 발생하는 문제 예제](https://goo.gl/nXplQ5)  
 예제에서 발생하는 문제는 스코프가 생성되고 유지되는 방법 때문에 생기는 것이다.
 이 문제는 다른 언어와는 다른 자바스크립트의 특징 때문에 발생하는 것으로, 자바스크립트의 스코프와 클로저에 대해서 잘 알아야 하는 이유가 여기에 있다.
 
-![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript_1_2.png)  
+![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_2.png)  
 foo-loop를 돌면서 addEventListener()로 콜백 함수를 설정할 때 익명함수가 선언되면서 이때부터 스코프가 생성되어
 스코프 체인(scope-chain)을 만들게 된다. 각 <div>의 클릭 이벤트에 설정되었던 콜백 함수들은 모두 같은 스코프의 변수인 i를 참조한다. 3번째 루프를 돌고나서 마지막에 i++가 되고나면 변수 i의 값이 3이 되면서 최종적으로 모든 콜백 함수들은 값이 3인 i를 참조한다. 그리고 나중에 클릭 이벤트가 일어나면 alert() 함수는 값이 3인 i를 참조하게 되어 모두 똑같이 "You clicked div #3"을 출력하는 것이다.
 
@@ -43,7 +43,7 @@ with (object) {
 
 [with를 이용한 문제 해결 예제]()
 
-![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript_1_3.png)
+![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_3.png)
 
 **with구문을 사용하면 안되는 이유**
 + with 구문을 사용한 소스의 모호성
