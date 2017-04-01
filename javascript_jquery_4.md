@@ -42,7 +42,7 @@ foo(function() {
 ```
 
 ### 클로저를 이해하고 있나요?
-[클로저 타이머](https://goo.gl/jpcaU0)
+[클로저 타이머](https://goo.gl/3g741g)
 
 ### 함수를 이용해 간단한 탭메뉴를 만들수 있나요?  
 [탭메뉴 실습(DOM)](https://goo.gl/uNkf0n)  
