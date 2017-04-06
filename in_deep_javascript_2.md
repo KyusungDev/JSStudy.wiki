@@ -34,7 +34,8 @@ color2.constructor === String; // true
 다른값으로 판단한다. color1은 String의 인스턴스이고 color2는 기본형이므로 서로 다르다는 결과가 나온다.  
 
 두 변수의 constructor 속성을 살펴보면 둘다 String이라고 나오는데, `color2`의 생성자가 String인 이유는 `color2.constructor`를 
-연산할 때 내부적으로 형변환이 일어난 다음에 `constructor`에 접근하기 때문이다. 속성으로 접근하는 경우 내부적으로 `GetValue`를 통해 값을 참조하는데, `GetValue`에서 기본형인 base에 대해서 속성값을 가져올 때 `ToObject`를 사용해서 기본형을 객체로 변경해서
+연산할 때 내부적으로 형변환이 일어난 다음에 `constructor`에 접근하기 때문이다.  
+속성으로 접근하는 경우 내부적으로 `GetValue`를 통해 값을 참조하는데, `GetValue`에서 기본형인 base에 대해서 속성값을 가져올 때 `ToObject`를 사용해서 기본형을 객체로 변경해서
 가져온다. 기본형 문자열을 `ToObject`함수의 인자로 넘겨주면 `String`은 String 객체를 생성한 뒤 입력값을 설정하여 반환한다.  
 따라서, 새로운 String 객체가 생성되어 반환되므로 `color2`의 속성에 접근하면 내부적으로는 String 객체로 변환된다.
 
