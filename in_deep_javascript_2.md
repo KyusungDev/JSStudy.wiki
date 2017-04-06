@@ -137,8 +137,7 @@ console.log("1: " + noVar);
 noVar = "Define a global variable without var keyword";
 console.log("2: " + noVar);
 ```
-위 결과에서 `noVar = "..."` 구문이 실행되기 전에는 변수가 window의 속성으로 정의되어 있지 않다.  
-따라서 `noVar` 변수에 접근하려고 하면 정의되지 않은 변수라는 레퍼런스 에러가 일어난다.  
+위 결과에서 `noVar = "..."` 구문이 실행되기 전에는 변수가 window의 속성으로 정의되어 있지 않다. 따라서 `noVar` 변수에 접근하려고 하면 정의되지 않은 변수라는 레퍼런스 에러가 일어난다.  
 
 > ECMAScript 2016 13.3.2 [Variable Statement](https://www.ecma-international.org/ecma-262/7.0/#sec-variable-statement)  
 
@@ -146,8 +145,7 @@ console.log("2: " + noVar);
 _선언된 모든 변수명을 instantiatedVarNames 목록으로 검사하여 정의되어 있지 않다면, 현재 환경에 var 키워드 등으로 정의된 변수들의 값을
 `undefined`로 초기화한다._  
 
-여기서 알 수 있는 것은, 함수의 소스코드인 code 전체를 기준으로 변수를 정의하기 때문에 **"`var` 키워드로 정의하는 변수는 위치는 의미가 없고,
-변수의 초기화 위치만 의미가 있다"**는 점이다. 따라서 소스코드 중간이나 if 등으로 분기할 때 var 키워드로 변수를 따로 구분하여 정의하는 것은
+여기서 알 수 있는 것은, 함수의 소스코드인 code 전체를 기준으로 변수를 정의하기 때문에 **`var` 키워드로 정의하는 변수는 위치는 의미가 없고, 변수의 초기화 위치만 의미가 있다**는 점이다. 따라서 소스코드 중간이나 if 등으로 분기할 때 var 키워드로 변수를 따로 구분하여 정의하는 것은
 성능에 아무런 영향을 미치지 않는다.
 
 > ECMAScript 2016 9.2.12 [FunctionDeclarationInstantiation](https://www.ecma-international.org/ecma-262/7.0/#sec-functiondeclarationinstantiation)  
@@ -162,7 +160,7 @@ JSLint에서는 모든 변수를 `var` 키워드 하나로 묶어서 함수의 �
 영향을 미칠 수 있다. 함수 상단에 선언할 경우 스코프에 대한 관리가 용이해진다.
 3. 미니피케이션 최적화
 + 미니피케이션이란 자바스크립트 소스 최적화 기법이다.
-+ `var`는 키워드라서 미니피케이션을 통해 더이상 작은 크기로 줄일수 없는 문제가 있다. 따라서 var 하나에 변수를 묶어서 선언하면 미니피케이션에서도 유리하다.
++ `var`는 키워드라서 미니피케이션을 통해 더이상 작은 크기로 줄일수 없는 문제가 있다. 따라서 `var` 하나에 변수를 묶어서 선언하면 미니피케이션에서도 유리하다.
 
 ### 글로벌 변수 최소화하기
 
