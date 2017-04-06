@@ -174,6 +174,22 @@ JSLint에서는 모든 변수를 `var` 키워드 하나로 묶어서 함수의 �
 - 잘 모르겠다 -> 클로저 방식
 
 ### 변수 사용 방법과 성능
+자바스크립트는 변수가 상위 스코프에 있을 때 내부적으로 변수 정의 환경 탐색을 재귀로 시행한다.  
+GetIdentifierReference() 함수는 변수 정의환경에서 변수명을 찾아갈 때 내부적인 동작을 정의하고 있다.
+여기서 envRec의 환경 레코드에 변수가 정의되었는지 확인한 다음, 없다면 상위 환경으로 가서 다시 재귀적으로 GetIdentifierReference() 함수를 호출한다.
+따라서 상위 스코프에 있는 변수를 탐색하는 것은 컴퓨팅 자원을 조금 소모한다.
+
+[상위 스코프 체인의 변수를 사용하는 일반적인 예](https://goo.gl/XjKKiO)
+
+![스코프 체인에 따른 변수 탐색](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_2_1.png)
+
+> ECMAScript 2016 8.1.2.1 [GetIdentifierReference (lex, name, strict)](https://www.ecma-international.org/ecma-262/7.0/#sec-getidentifierreference)  
+
+함수를 재귀로 호출하는 구성을 최적화하려면 상위 스코프에 정의된 변수를 하위 스코프의 로컬 변수로 끌어내리는것이 좋다.
+이러한 스코프와 마찬가지로, 변수의 속성 또한 한 단계 들어갈 때마다 컴퓨팅 자원이 조금 소모된다. 따라서, 이 또한 마찬가지로 로컬 변수로 끌어올 수 있다면
+로컬 변수로 정의하여 사용하는 것이 좋다. (속성에 속성에 접근하는 경우를 최소화하기)
+
+[로컬 변수로 정의하여 사용하는 예](https://goo.gl/YpLRhJ)
 
 
 
