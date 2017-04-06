@@ -65,3 +65,81 @@ String 함수호출은 내부적으로 ToString() 호출해서 값을 반환하�
 
 ### 글로벌 변수
 
+**글로벌 변수를 자제해야 하는 이유**  
+
+1. 소스와 데이터의 공개성과 다양한 라이으러리 등 외부 소스 활용
+  + 다른 라이브러리를 사용하거나, 큰 프로젝트로 소스를 나누어서 관리할 때 충동이 일어날 수 있다.
+  + 모듈화를 하거나 클로저를 통해 예방하는 것이 좋다.
+2. 비동기 로직과 이벤트 기반 처리
+  + 사용자의 입력 이벤트 또는 서버와의 통신등의 비동기 로직을 처리할 때 글로벌 변수가 사용되는 경우 예상치 못한 결과를 받게 될 수 있다.
+3. PC와 같이 좋은 성능에서부터 모바일의 안 좋은 성능까지 다양한 브라우징 환경
+  + 자바스크립트는 가비지 컬렉션을 사용하고 있어서 해당 변수를 참조하는 다른 변수나 함수가 있으면 메모리에서 해제하지 않는다. 또한, 동적인 변수 참조가
+  가능하기 때문에 하위 스코프가 살아있다면, 상위의 변수들도 계속 참조할 수 있는 상태로 남아있게 된다.
+  + 잠시 사용할 변수는 로컬 변수로 현재의 스코프에 올리고, AJAX의 요청으로 오게 될 대용량 데이터나 문자열로 로컬로 보관하고 처리가 끝나면 바로바로 메모리를 해제해주는 것이 좋다.
+
+### window 객체
+
+다음은 표준에서 "Global Object"에 대하여 정의된 부분이다.
+- 글로벌 객체는 단 하나만 유일하게 존재하며, 어떠한 컨텍스트가 실행되기 전에 먼저 생성된다.
+- 글로벌 객체는 내부적으로 생성자가 없으며, new를 이용해서 생성자로서 사용할 수 없다.
+- 글로벌 객체는 내부적으로 [[Call]] 함수가 없으며, 글로벌 객체를 함수로서 호출할 수 없다.
+- 글로벌 객체의 [[Prototype]]은 구현 방법에 따라 달라질 수 있다.
+- 글로벌 객체는 추가로 표준에 명시되어 있는 이 속성들 이외에도 추가 속성들이 정의될 수 있으며, 글로벌 객체 자신을 다시 속성으로 가지는 것도 포함될 수 있다.  예를 들면, HTML DOM에서 window 속성은 글로벌 객체 자신을 나타내는 속성이다.
+
+> ECMAScript 2016 18 [The Global Object](https://www.ecma-international.org/ecma-262/7.0/#sec-global-object)  
+
+다음과 같은 방법으로 window 객체를 활용할 수 있다.
+- window 객체를 통한 글로벌 변수 접근
+```js
+var myGlobal = "am i in window?";
+console.log(window.myGlobal);
+console.log(window["myGlobal"]);
+```
+- window 객체를 통한 글로벌 함수 호출
+```js
+function myGlobalFunction() {
+  alert("Global function invoked");
+}
+
+window["myGlobalFunction"]();
+window["myGlobalFunction"].call();
+```
+
+- window 객체를 통한 글로벌 함수 정의
+```js
+(function () {
+  window.myGlobalFunction = function() {
+    alert("Global function");
+  };
+}());
+
+myGlobalFunction();
+myGlobalFunction.call();
+```
+
+### 글로벌 변수 선언 방법의 차이
+var 키워드를 통해서 변수를 정의하면 현재 변수환경에 변수를 생성하고 `undefined`로 값을 초기화한다.  
+var 키워드를 이용하지 않으면 해당 구문이 직접 실행되는 순간에 글로벌 변수를 window 객체의 속성으로 추가한다.  
+
+1. var 키워드로 글로벌 변수 정의
+```js
+console.log("1: " + varExists + ", " + window.hasOwnProperty("varExists")); // undefined, true
+var varExists = "Define a global variable with var keyword"; 
+console.log("2: " + varExists);
+```
+위 결과는 1에서 varExists 값은 `undefined`가 나오고, 2에서 설정한 값이 나타난다.  
+따라서, window는 이미 var 키워드로 정의한 변수를 가지고 있음을 알 수 있다. 
+
+2. var 키워드 없이 글로벌 변수 정의
+```js
+console.log("Exists?: " + window.hasOwnProperty("noVar"));
+console.log("1: " + noVar);
+noVar = "Define a global variable without var keyword";
+console.log("2: " + noVar);
+```
+위 결과에서 `noVar = "..."` 구문이 실행되기 전에는 변수가 window의 속성으로 정의되어 있지 않다.  
+따라서 `noVar` 변수에 접근하려고 하면 정의되지 않은 변수라는 레퍼런스 에러가 일어난다.  
+
+> ECMAScript 2016 13.3.2 [Variable Statement](https://www.ecma-international.org/ecma-262/7.0/#sec-variable-statement)  
+
+변수 환경이 생성되는 대표적인 예는 함수이다. 함수의 실행환경을 초기화하는 단계중에는 다음과 같은 내용이 있다.
