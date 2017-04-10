@@ -6,9 +6,9 @@
 + **속 깊은 자바스크립트** / 양성익 / 루비페이퍼  
 [#1](in_deep_javascript_1) [#2](in_deep_javascript_2)
 + **자바스크립트 jQuery 완전정복 스터디 1** / 김춘경 / 위키북스  
-[#1](javascript_jquery_1) [#2](javascript_jquery_2) [#3](javascript_jquery_3) [#4](javascript_jquery_4)
+[#1](javascript_jquery_1) [#2](javascript_jquery_2) [#3](javascript_jquery_3) 
 + **자바스크립트 jQuery 완전정복 스터디 3** / 김춘경 / 위키북스  
-[#1]()
+[#0](javascript_jquery_3_0) [#1]()
 ---
 기타
 + [크롬 동적 디버깅](크롬_동적_디버깅)
