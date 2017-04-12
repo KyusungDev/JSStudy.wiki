@@ -103,6 +103,8 @@ console.log(unikys instanceof Person); // true
 console.log(unikys.constructor); // class Unikys extend Person
 ```
 
+[ES6 Class는 단지 prototype 상속의 문법설탕일 뿐인가?](https://gomugom.github.io/is-class-only-a-syntactic-sugar/#disqus_thread)
+
 ### Object.create 함수 크로스 브라우저 호환성 보완
 ```js
 // 크로스 브라우징을 위한 Object.create 함수 정의
