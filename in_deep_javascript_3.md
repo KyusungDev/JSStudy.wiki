@@ -83,7 +83,7 @@ this는 함수나 스코프 기반으로 결정되는 것이 아니라 호출 �
 ### 프로토타입의 사용
 [prototype을 사용하는 예](https://goo.gl/HvOAHq)
 
-`constructor.prototype` 코드로 접근하여 새로운 함수를 추가하고, 새로 생성된 객체들은 내부적으로 prototype를 공유하여 사용하므로 prototype에 추가된 함수를 사용할 수 있다. prototype의 또 다른 특징은 객체라는 점, 그리고 자바스크립트에서 객체 변경은 아주 자유롭다는 점이다. 따라서, 객체 생성 이후에도 prototype에 새로운 함수와 변수를 추가하거나 수정할 수 있다.
+`constructor.prototype` 코드로 접근하여 새로운 함수를 추가하고, 새로 생성된 객체들은 내부적으로 `prototype`를 공유하여 사용하므로 `prototype`에 추가된 함수를 사용할 수 있다. `prototype`의 또 다른 특징은 객체라는 점, 그리고 자바스크립트에서 객체 변경은 아주 자유롭다는 점이다. 따라서, 객체 생성 이후에도 `prototype`에 새로운 함수와 변수를 추가하거나 수정할 수 있다.
 
 ### 프로토타입과 생성자
 function 키워드로 정의한 객체가 생성될 때 다음과 같은 일이 일어난다.
@@ -103,14 +103,13 @@ Person.prototype.getBlog = function() {
 }
 ```
 
-생성자로 활용되는 Person의 경우에 아래와 같은 순환 구조로 속성이 만들어진다.
+생성자로 활용되는 `Person`의 경우에 아래와 같은 순환 구조로 속성이 만들어진다.  
 ![생성자의 순환 구조](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_3_1.png)  
 
-순환 구조에서 `new Person()`으로 객체를 생성하면 다음과 같은 구조가 생성된다.
+순환 구조에서 `new Person()`으로 객체를 생성하면 다음과 같은 구조가 생성된다.  
 ![객체 생성시 순환 구조](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_3_2.png)
 
-proto라는 프로토타입에 정의된 getName, getBlog 함수는 Person 객체에 들어가지 않고, 계속 proto에 남아있다. 그리고 새로운 Person 객체에서 F를 
-호출해서 초기화하면 F안에서 this.name과 this.blog를 설정함으로써, 초기화된 Person 객체가 name과 blog 속성을 갖게 된다.
+`proto`라는 프로토타입에 정의된 `getName`, `getBlog` 함수는 `Person` 객체에 들어가지 않고, 계속 `proto`에 남아있다. 그리고 새로운 `Person` 객체에서 F를 호출해서 초기화하면 F안에서 `this.name`과 `this.blog`를 설정함으로써, 초기화된 Person 객체가 name과 blog 속성을 갖게 된다.
 
 [변수의 constructor.prototype 순환 구조 확인](https://goo.gl/XVcGCO)
 [프로토타입에 있는 변수값을 직접 변경하는 예](https://goo.gl/HjF5Ci)
