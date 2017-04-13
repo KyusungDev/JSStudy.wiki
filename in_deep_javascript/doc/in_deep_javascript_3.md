@@ -104,10 +104,10 @@ Person.prototype.getBlog = function() {
 ```
 
 생성자로 활용되는 `Person`의 경우에 아래와 같은 순환 구조로 속성이 만들어진다.  
-![생성자의 순환 구조](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_3_1.png)  
+![생성자의 순환 구조](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_3_1.png)  
 
 순환 구조에서 `new Person()`으로 객체를 생성하면 다음과 같은 구조가 생성된다.  
-![객체 생성시 순환 구조](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_3_2.png)
+![객체 생성시 순환 구조](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_3_2.png)
 
 `proto`라는 프로토타입에 정의된 `getName`, `getBlog` 함수는 `Person` 객체에 들어가지 않고, 계속 `proto`에 남아있다. 그리고 새로운 `Person` 객체에서 F를 호출해서 초기화하면 F안에서 `this.name`과 `this.blog`를 설정함으로써, 초기화된 `Person` 객체가 `name`과 `blog` 속성을 갖게 된다.
 

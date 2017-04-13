@@ -5,14 +5,14 @@
 어떠한 변수가 스코프안에 선언되어 있으면 해당 스코프 안에서는 변수에 접근해서 읽거나 쓸수 있고,
 스코프 밖에서는 해당 변수에 접근할 수 없다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_1.png)  
+![](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_1_1.png)  
 
 ### 스코프의 함정
 [스코프 생성시 발생하는 문제 예제](https://goo.gl/nXplQ5)  
 예제에서 발생하는 문제는 스코프가 생성되고 유지되는 방법 때문에 생기는 것이다.
 이 문제는 다른 언어와는 다른 자바스크립트의 특징 때문에 발생하는 것으로, 자바스크립트의 스코프와 클로저에 대해서 잘 알아야 하는 이유가 여기에 있다.
 
-![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_2.png)  
+![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_1_2.png)  
 foo-loop를 돌면서 addEventListener()로 콜백 함수를 설정할 때 익명함수가 선언되면서 이때부터 스코프가 생성되어
 스코프 체인(scope-chain)을 만들게 된다. 각 `<div>`의 클릭 이벤트에 설정되었던 콜백 함수들은 모두 같은 스코프의 변수인 i를 참조한다. 3번째 루프를 돌고나서 마지막에 i++가 되고나면 변수 i의 값이 3이 되면서 최종적으로 모든 콜백 함수들은 값이 3인 i를 참조한다. 그리고 나중에 클릭 이벤트가 일어나면 alert() 함수는 값이 3인 i를 참조하게 되어 모두 똑같이 "You clicked div #3"을 출력하는 것이다.
 
@@ -43,7 +43,7 @@ with (object) {
 
 [with를 이용한 문제 해결 예제](https://goo.gl/JKNOuj)  
 
-![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_3.png)
+![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_1_3.png)
 
 **with구문을 사용하면 안되는 이유**
 + with 구문을 사용한 소스의 모호성
@@ -74,7 +74,7 @@ DOM의 하위 속성에는 자체적으로 변수를 가지고 있으면서 속�
 
 **1) 함수를 이용한 문제 해결**  
 [함수를 이용한 이벤트 핸들러 문제 해결](https://goo.gl/yeucIH)  
-![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_4.png)
+![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_1_4.png)
 
 with 구문와 비슷한 스코프체인을 생성한다.
 하지만 with가 가지고 있는 모호성을 배제하고, 완벽하게 이벤트 처리를 위한 별도의 스코프를 하나 만들어서 사용하게 된다. **이렇게 필요할 때 함수로 분리하는 것은 비동기 처리를 많이 하는 자바스크립트의 특성에서는 중요하게 생각해야 하는 개발 방식이다.**
@@ -85,7 +85,7 @@ with 구문와 비슷한 스코프체인을 생성한다.
 IIFE를 사용해서 함수(function)을 만들어서 반환하는 형태로 구현되어 있다.  
 반환된 함수는 index 변수를 상위 스코프 체인에 추가한 뒤 addEventListener() 함수의 2번째 인자로 들어간다.
 
-![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_5.png)  
+![생성되는 스코프 체인](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_1_5.png)  
 
 
 ## 클로저
@@ -127,4 +127,4 @@ setTimeout()이나 이벤트에 대한 콜백 함수등으로 등록했던 함�
 최근 자바스크립트 엔진들이 이러한 스코프체인 내의 변수 탐색에 대한 최적화를 하고 있어서 스코프 체인이 하나나 두 개이면 큰 차이는 없다.
 하지만 과하게 사용하면 이러한 상황이 쌓여서 퍼포먼스에 영향을 미친다.
 
-![스코프 체인 탐색](https://github.com/KyusungDev/JSStudy/wiki/javascript/books/in_deep_javascript/in_deep_javascript_1_6.png)  
+![스코프 체인 탐색](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_1_6.png)  
