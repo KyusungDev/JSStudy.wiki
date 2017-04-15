@@ -1,29 +1,29 @@
-자바스크립트 책읽기
-**자바스크립트를 말하다** / 한빛미디어 / 악셀 라우슈마이어   
+## 자바스크립트 책읽기  
+**자바스크립트를 말하다** (한빛미디어 / 악셀 라우슈마이어)
 + [내용 정리](speak_javascript_1)
 
-**인사이드 자바스크립트** / 한빛미디어 / 송형주, 고현준  
+**인사이드 자바스크립트** (한빛미디어 / 송형주, 고현준)
 + [함수](inside_javascript_1) 
 + [프로토타입 체이닝](inside_javascript_2)
 + [실행 컨텍스트](inside_javascript_3) 
 
-**속 깊은 자바스크립트** / 양성익 / 루비페이퍼  
+**속 깊은 자바스크립트** (루비페이퍼 / 양성익)
 + [자바스크립트의 스코프와 클로저](in_deep_javascript_1) 
 + [자바스크립트 변수](in_deep_javascript_2) 
 + [프로토타입과 객체지향, 그리고 상속](in_deep_javascript_3) 
 + [자바스크립트에서의 상속의 활용](in_deep_javascript_4)
 
-**자바스크립트 jQuery 완전정복 스터디 1** / 김춘경 / 위키북스  
+**자바스크립트 jQuery 완전정복 스터디 1** (위키북스 / 김춘경)
 + [반복문, 함수](javascript_jquery_basic_1_1) 
 + [함수 중급, 클로저](javascript_jquery_basic_1_2) 
 + [자바스크립트 코어 라이브러리](javascript_jquery_basic_1_3) 
 
-**자바스크립트 jQuery 완전정복 스터디 3** / 김춘경 / 위키북스  
+**자바스크립트 jQuery 완전정복 스터디 3** (위키북스 / 김춘경) 
 + [내용 복습](javascript_jquery_basic_3_1) 
 + [클래스 기초](javascript_jquery_basic_3_2)  
-+ [클래스 중급]((javascript_jquery_basic_3_3)
----
-기타
++ [클래스 중급](javascript_jquery_basic_3_3)
+
+## Tips
 + [크롬 동적 디버깅](크롬_동적_디버깅)
  
 
