@@ -8,7 +8,7 @@
 + **자바스크립트 jQuery 완전정복 스터디 1** / 김춘경 / 위키북스  
 [#1](javascript_jquery_basic_1_1) [#2](javascript_jquery_basic_1_2) [#3](javascript_jquery_basic_1_3) 
 + **자바스크립트 jQuery 완전정복 스터디 3** / 김춘경 / 위키북스  
-[#1](javascript_jquery_basic_3_1) [#2]()
+[#1](javascript_jquery_basic_3_1) [#2](javascript_jquery_basic_3_2)
 ---
 기타
 + [크롬 동적 디버깅](크롬_동적_디버깅)
