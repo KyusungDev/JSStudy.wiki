@@ -24,6 +24,9 @@
 + [클래스 기초](javascript_jquery_basic_3_2)  
 + [클래스 중급](javascript_jquery_basic_3_3)
 
+**JavaScript Patterns (패턴 내용만 정리)**  
++ [모듈 패턴](javascript_patterns_1)
+
 ## Tips
 + [크롬 동적 디버깅](크롬_동적_디버깅)
  
