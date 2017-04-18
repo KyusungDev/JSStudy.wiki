@@ -12,6 +12,7 @@
 + [자바스크립트 변수](in_deep_javascript_2) 
 + [프로토타입과 객체지향, 그리고 상속](in_deep_javascript_3) 
 + [자바스크립트에서의 상속의 활용](in_deep_javascript_4)
++ [디자인패턴 실용 - 모듈 패턴](in_deep_javascript_5)
 
 **자바스크립트 jQuery 완전정복 스터디 1** (위키북스 / 김춘경)
 + [반복문, 함수](javascript_jquery_basic_1_1) 
