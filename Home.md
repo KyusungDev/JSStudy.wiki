@@ -7,7 +7,7 @@
 + [프로토타입 체이닝](inside_javascript_2)
 + [실행 컨텍스트](inside_javascript_3) 
 
-**속 깊은 자바스크립트** (루비페이퍼 / 양성익)
+**속 깊은 자바스크립트** (루비페이퍼 / 양성익 / [Github](https://github.com/unikys/javascript_in_depth))
 + [자바스크립트의 스코프와 클로저](in_deep_javascript_1) 
 + [자바스크립트 변수](in_deep_javascript_2) 
 + [프로토타입과 객체지향, 그리고 상속](in_deep_javascript_3) 
