@@ -8,7 +8,7 @@
 이벤트 버블링 : 특정 DOM에서 이벤트가 발생하면 가장 하위 DOM 부터 상위의 부모 DOM으로 한단계씩 전파되는 것
 이벤트 캡처링 : 최상위 부모 DOM 부터 가장 하위의 DOM까지 부모에서부터 전파되는 것
 
-![in_deep_javascript_6_1](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_6_1.png)
+![javascript_in_depth_6_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth/images/javascript_in_depth_6_1.png)
 
 ### 이벤트 전달 세 단계
 1) 캡처링 단계 : 이벤트 객체가 window 객체로부터 대상 부모까지 순서대로 전달되는 단계

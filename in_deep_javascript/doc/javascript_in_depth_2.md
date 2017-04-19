@@ -181,7 +181,7 @@ GetIdentifierReference() 함수는 변수 정의환경에서 변수명을 찾아
 
 [상위 스코프 체인의 변수를 사용하는 일반적인 예](https://goo.gl/XjKKiO)
 
-![스코프 체인에 따른 변수 탐색](https://github.com/KyusungDev/JSStudy/wiki/in_deep_javascript/images/in_deep_javascript_2_1.png)
+![스코프 체인에 따른 변수 탐색](https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth/images/javascript_in_depth_2_1.png)
 
 > ECMAScript 2016 8.1.2.1 [GetIdentifierReference (lex, name, strict)](https://www.ecma-international.org/ecma-262/7.0/#sec-getidentifierreference)  
 
