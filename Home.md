@@ -17,6 +17,8 @@
 + [디자인패턴 실용 - 프락시 패턴](javascript_in_depth_7)
 + [디자인패턴 실용 - 데커레이터 패턴](javascript_in_depth_8)
 + [디자인패턴 실용 - Init-time branching 패턴](javascript_in_depth_9)
++ [디자인패턴 실용 - Self-defining function 패턴](javascript_in_depth_10)
++ [디자인패턴 실용 - 메모이제이션 패턴](javascript_in_depth_11)
 
 **자바스크립트 jQuery 완전정복 스터디 1** (위키북스 / 김춘경)
 + [반복문, 함수](javascript_jquery_basic_1_1) 
