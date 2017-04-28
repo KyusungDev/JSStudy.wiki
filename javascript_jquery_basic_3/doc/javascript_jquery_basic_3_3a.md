@@ -114,7 +114,6 @@ c.attr1 // 'a'
 존재하지 않고 `Object.prototype`에는 `__proto__` 속성이 존재하지 않으니 탐색을 종료하고 `undefined`를 리턴한다.
 
 ## 무엇을 할 수 있는가?
-`prototype` 
 
 
 [쉽게 이해하는 자바스크립트 프로토타입 체인](http://meetup.toast.com/posts/104)  
