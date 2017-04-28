@@ -73,7 +73,6 @@ person1.getName(); // 'Lee'
 
 ### 프로토타입 식별자 검색
 프로토타입 체인을 통해 객체의 메서드나 속성을 찾아가는 것  
-
 ```js
 var a = {
     attr1: 'a'
@@ -113,6 +112,9 @@ c.attr1 // 'a'
 그래서 `Object.prototype`은 `__proto__` 속성이 없다. 
 `attr0` 라는 속성은 프로토타입의 마지막 단계인 `Object.prototype`에 
 존재하지 않고 `Object.prototype`에는 `__proto__` 속성이 존재하지 않으니 탐색을 종료하고 `undefined`를 리턴한다.
+
+## 무엇을 할 수 있는가?
+`prototype` 
 
 
 [쉽게 이해하는 자바스크립트 프로토타입 체인](http://meetup.toast.com/posts/104)  
