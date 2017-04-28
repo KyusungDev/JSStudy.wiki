@@ -23,6 +23,8 @@ Person.prototype.getName = function() {
 
 ![javascript_jquery_basic_3_3a_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_1.png)
 
+![javascript_jquery_basic_3_3a_2](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_2.png)
+
 ```js
 // 인스턴스 생성
 function Person (name) {
@@ -51,7 +53,7 @@ person1.getName(); // 'Lee'
 
 위 코드가 실행되면 다음과 같은 형태로 프로토타입 체인이 생성된다.  
 
-![javascript_jquery_basic_3_3a_2](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_2.png)
+![javascript_jquery_basic_3_3a_3](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_3.png)
 
 
 ```js
