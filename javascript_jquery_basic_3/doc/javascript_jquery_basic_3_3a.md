@@ -59,7 +59,7 @@ person1.getName(); // 'Lee'
 console.log(Person.toString());
 ```
 
-***프로토타입 식별자 검색***
+**프로토타입 식별자 검색**  
 프로토타입 체인을 통해 객체의 메서드나 속성을 찾아가는 것  
 
 ```js
