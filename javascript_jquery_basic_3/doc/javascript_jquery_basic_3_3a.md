@@ -60,7 +60,7 @@ var person1 = new Person('Lee');
 
 // 엔진 내부에서 하는 일
 person1 = {}; // 새로운 객체를 만들고
-Person.call(person1, 'myName'); // call 이용해 Person 함수의 this를 p로 대신해서 실행해주고
+Person.call(person1, 'myName'); // call 이용해 Person 생성자를 호출(this를 person1로)
 person1.__proto__ = Person.prototype; // 프로토타입을 연결한다.
 
 person1.getName(); // 'Lee'
