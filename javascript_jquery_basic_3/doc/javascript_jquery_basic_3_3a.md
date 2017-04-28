@@ -20,7 +20,6 @@ Person.prototype.getName = function() {
 	return this.name;
 };
 ```
-
 ![javascript_jquery_basic_3_3a_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_1.png)
 
 ```js
@@ -36,7 +35,7 @@ Person.prototype.getName = function() {
 // toString은 Person의 속성이 아니다.
 console.log(Person.toString());
 ```
-
+  
 ![javascript_jquery_basic_3_3a_2](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_2.png)
 
 ```js
