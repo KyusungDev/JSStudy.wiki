@@ -1,9 +1,9 @@
 # 프로토타입을 통한 공유는 어떻게 동작하는가?
 
 **키워드**  
-- Prototype
-- `[[prototype]]` == `__proto__`
-- Constructor
+- `Prototype`
+- `__proto__` == `[[prototype]]`
+- `Constructor`
 
 **ECMAScript 구현 내용**  
 1) 모든 객체는 `__proto__` 객체를 프로퍼티로 갖는다. (내부 참조용으로 사용)
