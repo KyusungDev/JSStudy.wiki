@@ -125,7 +125,7 @@ c.attr1 // 'a'
 ## 무엇을 할 수 있는가?
 프로토타입 기반의 객체지향 상속을 구현할 수 있다.  
 [프로토타입 기반의 상속 구현](https://goo.gl/SfJyWS)  
-[ES6에서 Class를 이용한 상속 구현](https://goo.gl/Z93VLq)  
+[ES6에서 class와 extends를 이용한 상속 구현](https://goo.gl/Z93VLq)  
 
 ## 무엇을 더 알아야 하는가?
 조금 더 우아하게(?) 상속을 구현하는 방법  
