@@ -23,6 +23,20 @@ Person.prototype.getName = function() {
 
 ![javascript_jquery_basic_3_3a_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_1.png)
 
+```js
+// Person은 어떻게 toString()을 사용이 가능한 것일까?
+function Person (name) {
+	this.name = name;
+};
+
+Person.prototype.getName = function() {
+	return this.name;
+};
+
+// toString은 Person의 속성이 아니다.
+console.log(Person.toString());
+```
+
 ![javascript_jquery_basic_3_3a_2](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_2.png)
 
 ```js
@@ -54,12 +68,6 @@ person1.getName(); // 'Lee'
 위 코드가 실행되면 다음과 같은 형태로 프로토타입 체인이 생성된다.  
 
 ![javascript_jquery_basic_3_3a_3](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_3.png)
-
-
-```js
-// Person은 어떻게 toString()을 사용이 가능한 것일까?
-console.log(Person.toString());
-```
 
 ### 프로토타입 식별자 검색
 프로토타입 체인을 통해 객체의 메서드나 속성을 찾아가는 것  
