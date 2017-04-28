@@ -65,6 +65,7 @@ person1.__proto__ = Person.prototype; // 프로토타입을 연결한다.
 
 person1.getName(); // 'Lee'
 ```
+[객체를 생성 및 프로토타입 연결](https://goo.gl/vU7CN1)
 
 위 코드가 실행되면 다음과 같은 형태로 프로토타입 체인이 생성된다.  
 
