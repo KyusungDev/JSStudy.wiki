@@ -111,7 +111,7 @@ Person.prototype.getBlog = function() {
 
 `proto`라는 프로토타입에 정의된 `getName`, `getBlog` 함수는 `Person` 객체에 들어가지 않고, 계속 `proto`에 남아있다. 그리고 새로운 `Person` 객체에서 F를 호출해서 초기화하면 F안에서 `this.name`과 `this.blog`를 설정함으로써, 초기화된 `Person` 객체가 `name`과 `blog` 속성을 갖게 된다.
 
-[변수의 constructor.prototype 순환 구조 확인](https://goo.gl/XVcGCO)
+[변수의 constructor.prototype 순환 구조 확인](https://goo.gl/XVcGCO)  
 [프로토타입에 있는 변수값을 직접 변경하는 예](https://goo.gl/HjF5Ci)
 
 ### 객체 내의 속성 탐색 순서
