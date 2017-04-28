@@ -33,6 +33,7 @@
 + [내용 복습](javascript_jquery_basic_3_1) 
 + [클래스 기초](javascript_jquery_basic_3_2)  
 + [클래스 중급](javascript_jquery_basic_3_3)
++ [클래스 중급 - 프로토타입 공유에 대해서](javascript_jquery_basic_3_3a)
 
 **JavaScript Patterns (패턴 내용만 정리)**  
 + [모듈 패턴](javascript_patterns_1)
