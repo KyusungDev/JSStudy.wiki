@@ -2,7 +2,7 @@
 
 **키워드**  
 - Prototype
-- [[prototype]] == `__proto__`
+- `[[prototype]]` == `__proto__`
 - Constructor
 
 **ECMAScript 구현 내용**  
