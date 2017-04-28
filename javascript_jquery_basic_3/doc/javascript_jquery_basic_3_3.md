@@ -11,7 +11,7 @@ this가 만들어지는 경우 | this 값
 메서드에서 this | 메서드를 호출한 객체
 메서드 내부의 중첩함수에서 this | window 객체
 
-**[메서드 내부의 중첩함수에서 this](https://goo.gl/b6oHnD)**  
+**[메서드 내부의 중첩함수에서 this](https://goo.gl/JnHKXP)**  
 > 메서드 내부의 중첩함수에서의 경우 this를 저장하지 않으면 window 객체가 this가 된다.
 
 ### 함수호출() vs. new 함수호출()
