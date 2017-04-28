@@ -35,6 +35,8 @@ Person.prototype.getName = function() {
 // toString은 Person의 속성이 아니다.
 console.log(Person.toString());
 ```
+[Function.toString() 예제](https://goo.gl/B1f9EV)  
+
 ![javascript_jquery_basic_3_3a_2](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_3_3a_2.png)
 
 ```js
