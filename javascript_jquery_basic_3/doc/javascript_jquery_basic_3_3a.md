@@ -5,7 +5,7 @@
 - `__proto__` == `[[prototype]]`
 - `Constructor` == [[construct]]
 
-**ECMAScript 구현 명세**  
+**내부 구현**  
 1) 모든 객체는 `__proto__` 객체를 프로퍼티로 갖는다. (내부 참조용으로 사용)
 2) 생성자(또는 생성자 함수)는 `prototype` 객체를 프로퍼티로 갖는다. 
 3) `prototype` 객체는 `constructor` 객체를 프로퍼티로 갖는다.
