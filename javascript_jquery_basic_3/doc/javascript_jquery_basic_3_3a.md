@@ -2,8 +2,8 @@
 
 **키워드**  
 - `Prototype`
-- `__proto__` (ECMAScript 규격은 `[[prototype]]`로 표기)
-- `Constructor` (ECMAScript 규격은 `[[construct]]`로 표기)
+- `__proto__` (ECMAScript 명세는 `[[prototype]]`로 표기)
+- `Constructor` (ECMAScript 명세는 `[[construct]]`로 표기)
 
 **내부 구현**  
 1) 모든 객체는 `__proto__` 객체를 프로퍼티로 갖는다. (내부 참조용으로 사용)
