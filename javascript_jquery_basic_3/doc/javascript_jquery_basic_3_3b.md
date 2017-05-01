@@ -63,8 +63,8 @@ o.r = 'some value';
 o.t = 'some other value';
 ```
 
-[What does ':' (colon) do in JavaScript?](http://stackoverflow.com/questions/418799/what-does-colon-do-in-javascript)
-[Working with objects](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Working_with_Objects)
-[Object initializer](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Operators/Object_initializer)
+[What does ':' (colon) do in JavaScript?](http://stackoverflow.com/questions/418799/what-does-colon-do-in-javascript)  
+[Working with objects](https://developer.mozilla.org/ko/docs/Web/JavaScript/Guide/Working_with_Objects)  
+[Object initializer](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Operators/Object_initializer)  
 
 
