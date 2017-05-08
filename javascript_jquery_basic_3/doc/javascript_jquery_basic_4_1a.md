@@ -5,7 +5,8 @@
 // jQuery-3.2.1.js - Code Line 10246
 window.jQuery = window.$ = jQuery;
 ```
-**jQuery와 $는 동일한 변수다**  
+**jQuery와 $는 동일한 변수다**   
+  
 [jQuery 소스 코드 분석 2. 함수 객체 $](http://boycoding.tistory.com/47)
 
 ### `jQuery` 변수
@@ -60,7 +61,7 @@ init.prototype = jQuery.fn;
 정리하면, `$("p")`를 실행하면 `jQuery.fn.init` 인스턴스가 생성되며 내부에는 검색된 DOM 요소를 가지게 되고,
 `init.prototype`은 `jQuery.fn`를 가리키므로 `jQuery` 객체의 메서드를 사용할 수 있게 된다. (프로토타입 기반의 함수 공유)
 
-> 자바스크립트의 생성 규칙은 모든 객체는 자신을 생성한 생성자 함수의 prototype 프로퍼티가 가리키는 prototype 객체를 자신의 __proto__ 프로퍼티로 연결한다.
+> 자바스크립트의 생성 규칙은 모든 객체는 자신을 생성한 생성자 함수의 prototype 프로퍼티가 가리키는 prototype 객체를 자신의 `__proto__` 프로퍼티로 연결한다.
   
 ```js
 // redColor() 동작 과정
@@ -81,7 +82,7 @@ init.prototype = jQuery.fn;
 ```
 [redColor() 예제 다시보기](https://goo.gl/1zxwBh)  
   
-**each()에 대해서**
+### jQuery.fn.each() & jQuery.each()
 ```js
 // jQuery.fn.each
 // jQuery-3.2.1.js - Code Line 156
