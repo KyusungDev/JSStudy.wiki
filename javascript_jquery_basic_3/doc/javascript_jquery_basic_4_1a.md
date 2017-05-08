@@ -52,8 +52,7 @@ init = jQuery.fn.init = function( selector, context, root ) {
 // jQuery-3.2.1.js - Code Line 3060
 init.prototype = jQuery.fn;
 ```
-`jQuery.fn.init` 생성자는 jQuery.prototype 객체와 selector로 전달된 DOM 요소의 검색 결과를 포함하여 반환한다.   
-`init` 함수의 `prototype` 객체는 `jQuery.fn` 객체를 가리키도록 설정되어 있다.  
+`jQuery.fn.init` 생성자는 jQuery.prototype 객체와 selector로 전달된 DOM 요소의 검색 결과를 포함하여 반환한다. `init` 함수의 `prototype` 객체는 `jQuery.fn` 객체를 가리키도록 설정되어 있다.  
 
 즉, 다음과 같은 구조가 형성된다.  
 ![javascript_jquery_basic_4_1a_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_4_1a_1.png)
