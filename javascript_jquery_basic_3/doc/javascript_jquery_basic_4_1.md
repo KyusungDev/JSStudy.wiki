@@ -63,4 +63,8 @@ $결과.플러그인(옵션);
 })(jQuery)
 ```
 
+jQuery 플러그인은 jQuery 클래스의 fn이란 곳에 플러그인을 만든다.  
+여기서 fn은 prototype을 줄여 쓴 닉네임일 뿐이다.  
+jQuery 플러그인은 모두 jQuery의 인스턴스 메서드일 뿐이다.  
+  
 [실습 예제](https://goo.gl/1zxwBh)

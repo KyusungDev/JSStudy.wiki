@@ -142,6 +142,7 @@ jQuery.fn.extend({
 });
 //usage: $('.selector').xyz(). (Selector required like $('#button').click().)
 ```
-
+  
+[jQuery : 플러그인 개발](http://www.nextree.co.kr/p9989/)  
 [Difference between jQuery.extend and jQuery.fn.extend?
-](http://stackoverflow.com/questions/1991126/difference-between-jquery-extend-and-jquery-fn-extend)
+](http://stackoverflow.com/questions/1991126/difference-between-jquery-extend-and-jquery-fn-extend)  
