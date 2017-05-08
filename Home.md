@@ -35,6 +35,8 @@
 + [클래스 중급](javascript_jquery_basic_3_3)
 + [클래스 중급 - 프로토타입 공유에 대해서](javascript_jquery_basic_3_3a)
 + [클래스 중급 - 콜론을 사용하는 이유, 중첩함수에서의 this 바인딩](javascript_jquery_basic_3_3b)  
++ [jQuery 플러그인 제작](javascript_jquery_basic_4_1)  
++ [$("p").redColor()는 어떻게 동작하는가?](javascript_jquery_basic_4_1a)  
   
 **JavaScript Patterns (패턴 내용만 정리)**  
 + [모듈 패턴](javascript_patterns_1)
