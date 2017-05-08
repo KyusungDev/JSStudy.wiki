@@ -79,7 +79,7 @@ init.prototype = jQuery.fn;
   }
 })(jQuery);
 ```
-[redColor() 예제 다시보기](https://goo.gl/1zxwBh)  
+[redColor() 예제](https://goo.gl/1zxwBh)  
   
 ### jQuery.fn.each() & jQuery.each()
 ```js
@@ -118,6 +118,8 @@ jQuery.fn.each()를 호출하면, this를 매개변수로 jQuery.each()를 호�
 [jQuery 소스코드 분석과 함께하는 자바스크립트 공부](http://codefactory.kr/2011/12/05/jquery-sourcecode-analysis-javascript-study-2/)
 
 
+***
+
 ### `jQuery` 확장 vs. `jQuery.fn` 확장
 `$("p")`와 같이 선택자를 사용하려고 하는 경우 `jQuery.fn`에 메서드를 추가해야 한다.  
 선택자를 사용하는 경우 `jQuery.prototype` 객체를 참조하는 `jQuery.fn.init` 인스턴스가 생성되기 때문에 
@@ -145,3 +147,54 @@ jQuery.fn.extend({
 [jQuery : 플러그인 개발](http://www.nextree.co.kr/p9989/)  
 [Difference between jQuery.extend and jQuery.fn.extend?
 ](http://stackoverflow.com/questions/1991126/difference-between-jquery-extend-and-jquery-fn-extend)  
+
+### Sizzle
+**A pure-JavaScript CSS selector engine**  
+
+jQuery 1.3 버전부터 포함되어 사용되고 있다.
+```js
+// jQuery-3.2.1.js - Code Line 538
+var Sizzle = (function( window ) {
+    function Sizzle( selector, context, results, seed ) {
+        //...
+        return result; // Array
+    }
+    //...
+    return Sizzle;
+})( window );
+```
+
+`jQuery.find`로 Sizzle 함수를 참조하여, `jQuery.fn.find`나 `jQuery.fn.closet`와 같이 요소 탐색이 필요한 곳에서 사용되고 있다.
+
+```js
+// jQuery-3.2.1.js - Code Line 2795
+jQuery.find = Sizzle;
+
+// jQuery-3.2.1.js - Code Line 2903
+jQuery.fn.extend( {
+find: function( selector ) {
+	var i, ret,
+		len = this.length,
+		self = this;
+
+	if ( typeof selector !== "string" ) {
+		return this.pushStack( jQuery( selector ).filter( function() {
+			for ( i = 0; i < len; i++ ) {
+				if ( jQuery.contains( self[ i ], this ) ) {
+					return true;
+				}
+			}
+		} ) );
+	}
+
+	ret = this.pushStack( [] );
+
+	for ( i = 0; i < len; i++ ) {
+		jQuery.find( selector, self[ i ], ret );
+	}
+
+	return len > 1 ? jQuery.uniqueSort( ret ) : ret;
+},
+})
+```
+[Sizzle](http://sizzlejs.com/)
