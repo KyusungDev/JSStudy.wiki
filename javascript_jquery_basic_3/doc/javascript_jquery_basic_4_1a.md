@@ -119,8 +119,29 @@ jQuery.fn.each()를 호출하면, this를 매개변수로 jQuery.each()를 호�
 [jQuery 소스코드 분석과 함께하는 자바스크립트 공부](http://codefactory.kr/2011/12/05/jquery-sourcecode-analysis-javascript-study-2/)
 
 
+### `jQuery` 확장 vs. `jQuery.fn` 확장
+`$("p")`와 같이 선택자를 사용하려고 하는 경우 `jQuery.fn`에 메서드를 추가해야 한다.  
+선택자를 사용하는 경우 `jQuery.prototype` 객체를 참조하는 `jQuery.fn.init` 인스턴스가 생성되기 때문에 
+`jQuery` 객체에 추가된 메서드는 사용할 수 없다.
 
+- 선택자를 사용하지 않는 경우 jQuery.extend() 사용
+- 선택자를 사용하는 경우 jQuery.fn.extend() 사용
 
+```js
+jQuery.extend({
+    abc: function(){
+        alert('abc');
+    }
+});
+// usage: $.abc(). (No selector required like $.ajax().)
+
+jQuery.fn.extend({
+    xyz: function(){
+        alert('xyz');
+    }
+});
+//usage: $('.selector').xyz(). (Selector required like $('#button').click().)
+```
 
 
 
