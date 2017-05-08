@@ -172,29 +172,63 @@ jQuery.find = Sizzle;
 
 // jQuery-3.2.1.js - Code Line 2903
 jQuery.fn.extend( {
-find: function( selector ) {
-	var i, ret,
-		len = this.length,
-		self = this;
+    find: function( selector ) {
+        var i, ret,
+            len = this.length,
+            self = this;
 
-	if ( typeof selector !== "string" ) {
-		return this.pushStack( jQuery( selector ).filter( function() {
-			for ( i = 0; i < len; i++ ) {
-				if ( jQuery.contains( self[ i ], this ) ) {
-					return true;
-				}
-			}
-		} ) );
-	}
+        if ( typeof selector !== "string" ) {
+            return this.pushStack( jQuery( selector ).filter( function() {
+                for ( i = 0; i < len; i++ ) {
+                    if ( jQuery.contains( self[ i ], this ) ) {
+                        return true;
+                    }
+                }
+            } ) );
+        }
 
-	ret = this.pushStack( [] );
+        ret = this.pushStack( [] );
 
-	for ( i = 0; i < len; i++ ) {
-		jQuery.find( selector, self[ i ], ret );
-	}
+        for ( i = 0; i < len; i++ ) {
+            jQuery.find( selector, self[ i ], ret );
+        }
 
-	return len > 1 ? jQuery.uniqueSort( ret ) : ret;
-},
+        return len > 1 ? jQuery.uniqueSort( ret ) : ret;
+    },
+})
+
+// jQuery-3.2.1.js - Code Line 3091
+jQuery.fn.extend( {
+    closest: function( selectors, context ) {
+        var cur,
+            i = 0,
+            l = this.length,
+            matched = [],
+            targets = typeof selectors !== "string" && jQuery( selectors );
+
+        // Positional selectors never match, since there's no _selection_ context
+        if ( !rneedsContext.test( selectors ) ) {
+            for ( ; i < l; i++ ) {
+                for ( cur = this[ i ]; cur && cur !== context; cur = cur.parentNode ) {
+
+                    // Always skip document fragments
+                    if ( cur.nodeType < 11 && ( targets ?
+                        targets.index( cur ) > -1 :
+
+                        // Don't pass non-elements to Sizzle
+                        cur.nodeType === 1 &&
+                            jQuery.find.matchesSelector( cur, selectors ) ) ) {
+
+                        matched.push( cur );
+                        break;
+                    }
+                }
+            }
+        }
+
+        return this.pushStack( matched.length > 1 ? jQuery.uniqueSort( matched ) : matched );
+    },
 })
 ```
+
 [Sizzle](http://sizzlejs.com/)
