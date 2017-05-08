@@ -1,67 +1,128 @@
-# jQuery 플러그인 제작
-## jQuery 확장 소개
-### jQuery 확장 요소의 종류
-1) 유틸리티  
-    코딩에 도움을 주는 기능들을 의미한다.  
-    사용법은 주로 jQuery 인스턴스를 생성하지 않고 다음과 같이 jQuery 클래스에 직접 접근해서 사용합니다.  
-```js
-jQuery.유틸리티();
+# `$("p").redColor()`는 어떻게 동작하는가?
 
-$.유틸리티();
+### `'$'`변수
+```js
+// jQuery-3.2.1.js - Code Line 10246
+window.jQuery = window.$ = jQuery;
 ```
+**jQuery와 $는 동일한 변수다**  
+[jQuery 소스 코드 분석 2. 함수 객체 $](http://boycoding.tistory.com/47)
 
-2) 플러그인  
-    노드를 다루는 특정 기능을 재사용하고자 할 때 사용하는 포장 기능이다.  
-    사용법은 주로 다음과 같이 jQuery 객체를 생성한 후에 사용한다.
+### `jQuery` 변수
 ```js
-$("선택자").플러그인(옵션);
-
-var $결과 = $("선택자");
-$결과.플러그인(옵션);
+// jQuery-3.2.1.js - Code Line 94
+var jQuery = function( selector, context ) {
+    return new jQuery.fn.init( selector, context );
+},
 ```
+`jQuery` 변수는 `jQuery.fn.init` 생성자를 호출하여 새로운 인스턴스를 생성하여 반환하는 [[함수]]로 정의되어 있다.   
+(new를 사용하는 함수이므로 생성자로 부른다) 
 
-## jQuery 유틸리티 만들기
-### 자주 사용하는 유틸리티  
-- **trim()**  
-문자열에 시작과 끝에 있는 공백을 제거한다.
+[Help understanding jQuery's jQuery.fn.init Why is init in fn
+](http://stackoverflow.com/questions/4754560/help-understanding-jquerys-jquery-fn-init-why-is-init-in-fn)
 
-- **index()**  
-일치하는 요소중에 주어진 요소를 찾는다.
+### `jQuery.fn` ? 
+`jQuery.fn`은 `jQuery.prototype`의 별칭이다. 이것은 미학적이며 타이핑을 적게할 수 있다.  
 
-- **proxy()**  
-함수 내부의 this를 특정 객체로 변환한다.  
+[What does jQuery.fn mean?](http://stackoverflow.com/questions/4083351/what-does-jquery-fn-mean)
+[Why jQuery do this: jQuery.fn.init.prototype = jQuery.fn?](http://stackoverflow.com/questions/1755080/why-jquery-do-this-jquery-fn-init-prototype-jquery-fn)
 
-    > [this에서 발생하는 문제](https://goo.gl/XG8Y8Q)  
-    > [문제 해결 방법](https://goo.gl/vtGLIk)  
-    > [Function.prototype.bind](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)  
-    > [JavaScript 프록시(Proxy)](https://hyunseob.github.io/2016/08/17/javascript-proxy/)  
-
-- **extend()**  
-두개 이상의 객체의 내용을 첫번째 객체로 병합한다.  
-    > [jQuery.extend()](http://api.jquery.com/jQuery.extend/)  
-
-- **data()**
-해당 엘리먼트에 Javascript Type의 value를 로 저장하거나 저장되어있는 데이터를 읽어온다.  
-    > [jQuery: data() 이해와 활용](http://www.nextree.co.kr/p10155/)
-
-> [jQuery Utilities](https://api.jquery.com/category/utilities/)  
-> [jQuery Utilities (Tutorialspoint)](https://www.tutorialspoint.com/jquery/jquery-utilities.htm)  
-
-
-## jQuery 플러그인 만들기
-특정 기능을 재사용하고자 할 때 사용하는 포장 기능이다.
-
-**플러그인 구조**
+### `jQuery.fn.init` 생성자
 ```js
-(function($) {
-    $.fn.플러그인이름 = function(속성 값) {
-        this.each(function(index) {
+// jQuery-3.2.1.js - Code Line 2960
+init = jQuery.fn.init = function( selector, context, root ) {
+	var match, elem;
 
-        }
+    // HANDLE: $(""), $(null), $(undefined), $(false)
+    if ( !selector ) {
         return this;
     }
-})(jQuery)
+
+    // Handle HTML strings
+    if ( typeof selector === "string" ) {
+        // ... more code
+    }
+
+    // ...
+    return jQuery.makeArray( selector, this );
+};
 ```
+
+```js
+// jQuery-3.2.1.js - Code Line 3060
+init.prototype = jQuery.fn;
+```
+`jQuery.fn.init` 생성자는 jQuery.prototype 객체와 selector로 전달된 DOM 요소를의 검색 결과를 포함하여 반환한다.   
+`init` 함수의 `prototype` 객체는 `jQuery.fn` 객체를 가리키도록 설정되어 있다.  
+
+즉, 다음과 같은 구조가 형성된다.  
+![javascript_jquery_basic_4_1a_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_4_1a_1.png)
+
+정리하면, `$("p")`를 실행하면 `jQuery.fn.init` 인스턴스가 생성되며 내부에는 검색된 DOM 요소를 가지게 되고,
+`init.prototype`은 `jQuery.fn`를 가리키므로 `jQuery` 객체의 메서드를 사용할 수 있게 된다. (프로토타입 기반의 함수 공유)
+
+```js
+(function($) {
+  $.fn.redColor = function() {
+    // this === jQuery.fn.init 객체
+    this.each(function(index) {
+      // this === DOM 요소 (p)
+      // $(DOM Element) 형태로 다시 검색
+      // jQuery-3.2.1.js - Code Line 3041
+      // HANDLE: $(DOMElement) {...} 부분에서 해당 DOM 요소포함한 jQuery.fn.init 객체를 반환
+      $(this).css("border", "4px solid #f00");
+    })
+    // 메서드 체인닝 호출을 위해 this 리턴
+    return this;
+  }
+})(jQuery);
+```
+[redColor() 예제 다시보기](https://goo.gl/1zxwBh)  
+  
+**each()에 대해서**
+```js
+// jQuery.fn.each
+// jQuery-3.2.1.js - Code Line 156
+each: function( callback ) {
+    return jQuery.each( this, callback );
+},
+
+// jQuery.each
+// jQuery-3.2.1.js - Code Line 356
+each: function( obj, callback ) {
+    var length, i = 0;
+
+    if ( isArrayLike( obj ) ) {
+        length = obj.length;
+        for ( ; i < length; i++ ) {
+            if ( callback.call( obj[ i ], i, obj[ i ] ) === false ) {
+                break;
+            }
+        }
+    } else {
+        for ( i in obj ) {
+            // obj[i] === this
+            if ( callback.call( obj[ i ], i, obj[ i ] ) === false ) {
+                break;
+            }
+        }
+    }
+    return obj;
+},
+```
+jQuery.fn.each()를 호출하면, this를 매개변수로 jQuery.each()를 호출한다.
+
+[jQuery 소스 코드 분석 5. jQuery.fn.init](http://boycoding.tistory.com/50)
+[jQuery 소스코드 분석과 함께하는 자바스크립트 공부](http://codefactory.kr/2011/12/05/jquery-sourcecode-analysis-javascript-study-2/)
+
+
+
+
+
+
+
+
+### selector는 어떻게 동작하는가?
 
 jQuery 플러그인은 jQuery 클래스의 fn이란 곳에 플러그인을 만든다.
 여기서 fn은 prototype을 줄여 쓴 닉네임일 뿐이다.
@@ -74,18 +135,6 @@ http://blog.naver.com/PostView.nhn?blogId=jjoommnn&logNo=130145313318&parentCate
 [예제](https://goo.gl/J2wqSW)
 
 Sizzle.js
-
-$("p").redColor() 의 동작
-
-// 89
-var jQuery = function( selector, context ) {
-    return new jQuery.fn.init( selector, context );
-},
-
-// 2960
-jQuery.fn.init = function( selector, context, root ) {
-    return ( context || root ).find( selector );
-}
 
 // 538
 var Sizzle = (function( window ) {
@@ -103,7 +152,8 @@ jQuery.find = Sizzle;
 // 2903
 jQuery.fn.extend( {
 	find: function( selector ) {
-    }
+    // ...
+  }
 })
 
 // console.log(jQuery.fn.find)
