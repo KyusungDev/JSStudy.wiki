@@ -231,6 +231,6 @@ jQuery.fn.extend( {
 })
 ```
 
-[Sizzle](http://sizzlejs.com/)
-[How jQuery selects elements using Sizzle](http://blog.bigbinary.com/2010/02/15/how-jquery-selects-elements-using-sizzle.html)
+[Sizzle](http://sizzlejs.com/)  
+[How jQuery selects elements using Sizzle](http://blog.bigbinary.com/2010/02/15/how-jquery-selects-elements-using-sizzle.html)  
 [jQuery 퍼포먼스 향상을 위한 Tips And Tricks](http://codefactory.kr/2011/12/07/jquery-performance-tips-and-tricks/)
