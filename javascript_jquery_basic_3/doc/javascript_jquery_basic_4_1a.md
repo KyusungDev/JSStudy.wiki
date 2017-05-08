@@ -1,6 +1,6 @@
-# `$(selector)`는 어떻게 동작하는가?
+# $(selector)는 어떻게 동작하는가?
 
-### `'$'`변수
+### '$'변수
 ```js
 // jQuery-3.2.1.js - Code Line 10246
 window.jQuery = window.$ = jQuery;
@@ -9,7 +9,7 @@ window.jQuery = window.$ = jQuery;
   
 [jQuery 소스 코드 분석 2. 함수 객체 $](http://boycoding.tistory.com/47)
 
-### `jQuery` 변수
+### 'jQuery' 변수
 ```js
 // jQuery-3.2.1.js - Code Line 94
 var jQuery = function( selector, context ) {
@@ -27,7 +27,7 @@ var jQuery = function( selector, context ) {
 [What does jQuery.fn mean?](http://stackoverflow.com/questions/4083351/what-does-jquery-fn-mean)  
 [Why jQuery do this: jQuery.fn.init.prototype = jQuery.fn?](http://stackoverflow.com/questions/1755080/why-jquery-do-this-jquery-fn-init-prototype-jquery-fn)
 
-### `jQuery.fn.init` 생성자
+### jQuery.fn.init 생성자
 ```js
 // jQuery-3.2.1.js - Code Line 2960
 init = jQuery.fn.init = function( selector, context, root ) {
@@ -52,7 +52,7 @@ init = jQuery.fn.init = function( selector, context, root ) {
 // jQuery-3.2.1.js - Code Line 3060
 init.prototype = jQuery.fn;
 ```
-`jQuery.fn.init` 생성자는 jQuery.prototype 객체와 selector로 전달된 DOM 요소의 검색 결과를 포함하여 반환한다. `init` 함수의 `prototype` 객체는 `jQuery.fn` 객체를 가리키도록 설정되어 있다.  
+`jQuery.fn.init` 생성자는 `jQuery.prototype` 객체와 selector로 전달된 DOM 요소의 검색 결과를 포함하여 반환한다. `init` 함수의 `prototype` 객체는 `jQuery.fn` 객체를 가리키도록 설정되어 있다.  
 
 즉, 다음과 같은 구조가 형성된다.  
 ![javascript_jquery_basic_4_1a_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_4_1a_1.png)
@@ -60,7 +60,7 @@ init.prototype = jQuery.fn;
 정리하면, `$("p")`를 실행하면 `jQuery.fn.init` 인스턴스가 생성되며 내부에는 검색된 DOM 요소를 가지게 되고,
 `init.prototype`은 `jQuery.fn`를 가리키므로 `jQuery` 객체의 메서드를 사용할 수 있게 된다. (프로토타입 기반의 함수 공유)
 
-> 자바스크립트의 생성 규칙은 모든 객체는 자신을 생성한 생성자 함수의 prototype 프로퍼티가 가리키는 prototype 객체를 자신의 `__proto__` 프로퍼티로 연결한다.
+> 자바스크립트의 생성 규칙은 모든 객체는 자신을 생성한 생성자 함수의 `prototype` 프로퍼티가 가리키는 `prototype` 객체를 자신의 `__proto__` 프로퍼티로 연결한다.
   
 ```js
 // redColor() 동작 과정
