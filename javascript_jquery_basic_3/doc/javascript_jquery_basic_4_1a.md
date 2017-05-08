@@ -15,16 +15,15 @@ var jQuery = function( selector, context ) {
     return new jQuery.fn.init( selector, context );
 },
 ```
-`jQuery` 변수는 `jQuery.fn.init` 생성자를 호출하여 새로운 인스턴스를 생성하여 반환하는 [[함수]]로 정의되어 있다.   
-(new를 사용하는 함수이므로 생성자로 부른다) 
+`jQuery` 변수는 `jQuery.fn.init` 생성자를 호출하여 새로운 인스턴스를 생성하여 반환하는 [[함수]]로 정의되어 있다. (new를 사용하는 함수이므로 생성자로 부른다)  
 
 [Help understanding jQuery's jQuery.fn.init Why is init in fn
 ](http://stackoverflow.com/questions/4754560/help-understanding-jquerys-jquery-fn-init-why-is-init-in-fn)
 
 ### `jQuery.fn` ? 
-`jQuery.fn`은 `jQuery.prototype`의 별칭이다. 이것은 미학적이며 타이핑을 적게할 수 있다.  
+`jQuery.fn`은 `jQuery.prototype`의 별칭이다. 이것은 미학적이며 조금만 타이핑을 해도된다.
 
-[What does jQuery.fn mean?](http://stackoverflow.com/questions/4083351/what-does-jquery-fn-mean)
+[What does jQuery.fn mean?](http://stackoverflow.com/questions/4083351/what-does-jquery-fn-mean)  
 [Why jQuery do this: jQuery.fn.init.prototype = jQuery.fn?](http://stackoverflow.com/questions/1755080/why-jquery-do-this-jquery-fn-init-prototype-jquery-fn)
 
 ### `jQuery.fn.init` 생성자
@@ -52,7 +51,7 @@ init = jQuery.fn.init = function( selector, context, root ) {
 // jQuery-3.2.1.js - Code Line 3060
 init.prototype = jQuery.fn;
 ```
-`jQuery.fn.init` 생성자는 jQuery.prototype 객체와 selector로 전달된 DOM 요소를의 검색 결과를 포함하여 반환한다.   
+`jQuery.fn.init` 생성자는 jQuery.prototype 객체와 selector로 전달된 DOM 요소의 검색 결과를 포함하여 반환한다.   
 `init` 함수의 `prototype` 객체는 `jQuery.fn` 객체를 가리키도록 설정되어 있다.  
 
 즉, 다음과 같은 구조가 형성된다.  
@@ -112,7 +111,7 @@ each: function( obj, callback ) {
 ```
 jQuery.fn.each()를 호출하면, this를 매개변수로 jQuery.each()를 호출한다.
 
-[jQuery 소스 코드 분석 5. jQuery.fn.init](http://boycoding.tistory.com/50)
+[jQuery 소스 코드 분석 5. jQuery.fn.init](http://boycoding.tistory.com/50)  
 [jQuery 소스코드 분석과 함께하는 자바스크립트 공부](http://codefactory.kr/2011/12/05/jquery-sourcecode-analysis-javascript-study-2/)
 
 
