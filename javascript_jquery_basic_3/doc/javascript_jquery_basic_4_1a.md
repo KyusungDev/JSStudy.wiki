@@ -1,6 +1,6 @@
 # $(selector)는 어떻게 동작하는가?
 
-### '$'변수
+### '$' 변수
 ```js
 // jQuery-3.2.1.js - Code Line 10246
 window.jQuery = window.$ = jQuery;
@@ -21,8 +21,8 @@ var jQuery = function( selector, context ) {
 [Help understanding jQuery's jQuery.fn.init Why is init in fn
 ](http://stackoverflow.com/questions/4754560/help-understanding-jquerys-jquery-fn-init-why-is-init-in-fn)
 
-### `jQuery.fn` ? 
-`jQuery.fn`은 `jQuery.prototype`의 별칭이다. 이것은 미학적이며 조금만 타이핑을 해도된다.
+### jQuery.fn
+`jQuery.fn`은 `jQuery.prototype`의 별칭이다. 이것은 타이핑을 줄일 수 있다.
 
 [What does jQuery.fn mean?](http://stackoverflow.com/questions/4083351/what-does-jquery-fn-mean)  
 [Why jQuery do this: jQuery.fn.init.prototype = jQuery.fn?](http://stackoverflow.com/questions/1755080/why-jquery-do-this-jquery-fn-init-prototype-jquery-fn)
