@@ -104,7 +104,6 @@ each: function( obj, callback ) {
         }
     } else {
         for ( i in obj ) {
-            // obj[i] === this
             if ( callback.call( obj[ i ], i, obj[ i ] ) === false ) {
                 break;
             }
