@@ -80,7 +80,7 @@ IIFE로 jQuery 변수를 $로 받아서 $.fn(jQuery.fn)에 redColor함수를 추
   }
 })(jQuery);
 ```
-[redColor() 예제](https://goo.gl/1zxwBh)  
+[redColor() 예제](https://goo.gl/acFS0c)  
   
 ### jQuery.fn.each() & jQuery.each()
 ```js
