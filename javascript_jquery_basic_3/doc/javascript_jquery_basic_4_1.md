@@ -73,10 +73,10 @@ jQuery 플러그인은 모두 jQuery의 인스턴스 메서드일 뿐이다.
 [실습](https://goo.gl/JEq4O8)  
 
 ## 함수 기반 플러그인 만들기
-
+  
 ## 클래스 기반 플러그인 만들기
-
-### find, filter, children
+  
+**find, filter, children**  
 - `find` : 검색된 결과 객체 집합의 모든 하위레벨(자식)을 검색 할때 사용 합니다.  
   + `("A").find("B")` : A 하위에서 B를 찾음
 - `filter` : 검색된 결과 객체 집합에서 특정 집합으로 다시 한번 검색 할때 사용합니다.  
@@ -86,8 +86,8 @@ jQuery 플러그인은 모두 jQuery의 인스턴스 메서드일 뿐이다.
 
 [find, filter, children](http://ddoong2.com/413)
 
-### 플러그인 그룹 만들기
-
+## 플러그인 그룹 만들기
+  
 ## extend() 메서드를 활용한 플러그인 옵션 처리
 **매개변수가 여러개인 경우**  
 ```js
@@ -158,3 +158,5 @@ console.log( "After: " + jQuery.foo );
 // Before: undefined
 // After: 1
 ```
+
+[How does extend() work in jQuery?](http://stackoverflow.com/questions/4528744/how-does-extend-work-in-jquery)
