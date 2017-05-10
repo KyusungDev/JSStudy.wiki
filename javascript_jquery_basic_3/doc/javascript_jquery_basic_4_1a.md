@@ -80,7 +80,7 @@ IIFE로 jQuery 변수를 $로 받아서 $.fn(jQuery.fn)에 redColor함수를 추
   }
 })(jQuery);
 ```
-[redColor() 예제](https://goo.gl/acFS0c)  
+[redColor() 예제](https://goo.gl/4tVqZo)  
   
 ### jQuery.fn.each() & jQuery.each()
 ```js
@@ -120,7 +120,7 @@ jQuery.fn.each()를 호출하면, this를 매개변수로 jQuery.each()를 호�
 
 ***
 
-### `jQuery` 확장 vs. `jQuery.fn` 확장
+### `jQuery.extend()`와 `jQuery.fn.extend()`
 `$("p")`와 같이 선택자를 사용하려고 하는 경우 `jQuery.fn`에 메서드를 추가해야 한다.  
 선택자를 사용하는 경우 `jQuery.prototype` 객체를 참조하는 `jQuery.fn.init` 인스턴스가 생성되기 때문에 
 `jQuery` 객체에 추가된 메서드는 사용할 수 없다.
