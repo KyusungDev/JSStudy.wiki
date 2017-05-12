@@ -24,7 +24,7 @@
   + [콜백 패턴](javascript_in_depth_13)
   + [커링 패턴](javascript_in_depth_14)
 
-**속 깊은 jQuery**
+**속 깊은 jQuery** (루비페이퍼 / 원형섭)
 + [요소 선택하기](jquery_in_depth_1)
 + [횡단 탐색하기](jquery_in_depth_2)
 + [선택자와 성능](jquery_in_depth_3)
