@@ -24,6 +24,10 @@
   + [콜백 패턴](javascript_in_depth_13)
   + [커링 패턴](javascript_in_depth_14)
 
+**속 깊은 jQuery**
++ [요소 선택하기](jquery_in_depth_1)
++ [횡단 탐색하기](jquery_in_depth_2)
+
 **자바스크립트 jQuery 완전정복 스터디 1** (위키북스 / 김춘경)
 + [반복문, 함수](javascript_jquery_basic_1_1) 
 + [함수 중급, 클로저](javascript_jquery_basic_1_2) 
