@@ -1,7 +1,7 @@
 # 선택자와 성능
 ## 기본 선택자의 성능
   
-_**ID 선택자 >= 클래스 선택자 = 태그 이름 선택자**_
+_**ID 선택자 >= 클래스 선택자 = 태그 이름 선택자**_  
 ID 선택자, 클래스 선택자, 태그 이름 선택자는 가장 속도가 빠르다. 이 3개의 선택자는 다른 선택자와 결합해 사용하지 않기를 추천한다.
 
 ## 후손 선택자와 find() 메서드
@@ -42,7 +42,7 @@ $( ".data table.attendees td.gonzalez" );
 $( ".data td.gonzalez" );
 ```
 
-Selector 엔진은 요소를 찾을 때 탐색할 레이어가 적기 때문에 보다 좋은 DOM은 성능 향상시키는데 도움을 줍니다.  
+Selector 엔진은 요소를 찾을 때 탐색할 레이어가 적기 때문에 보다 좋은 DOM은 성능 향상시키는데 도움을 준다.  
   
 **link ID-Based Selectors**  
 선택기를 ID로 시작하는 것이 안전한 방법이다.
@@ -55,6 +55,6 @@ $( "#container div.robotarm" );
 $( "#container" ).find( "div.robotarm" );
 ```
 
-첫번째 접근 방식은 jQuery는 `document.querySelectorAll()`을 사용하여 DOM을 쿼리합니다. 두번째 접근 방식은 `document.getElementById()`를 사용합니다. 속도 향상은 후속으로 사용된 `find()` 때문에 줄어들지만 성능은 더 빠릅니다.  
+첫번째 접근 방식은 jQuery는 `document.querySelectorAll()`을 사용하여 DOM을 쿼리한다. 두번째 접근 방식은 `document.getElementById()`를 사용한다. 속도 향상은 후속으로 사용된 `find()` 때문에 줄어들지만 성능은 더 빠르다.
   
 [Optimize Selector](https://learn.jquery.com/performance/optimize-selectors/)  
