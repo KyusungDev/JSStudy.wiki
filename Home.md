@@ -50,5 +50,5 @@
 
 ## Tips
 + [크롬 동적 디버깅](크롬_동적_디버깅)
- 
++ [SOP, JSON](same_origin_policy)
 
