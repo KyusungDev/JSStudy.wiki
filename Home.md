@@ -7,7 +7,7 @@
 + [프로토타입 체이닝](inside_javascript_2)
 + [실행 컨텍스트](inside_javascript_3) 
 
-**속 깊은 자바스크립트** (루비페이퍼 / 양성익 / [Github](https://github.com/unikys/javascript_in_depth))
+**속 깊은 자바스크립트** (루비페이퍼 / 양성익 / [github](https://github.com/unikys/javascript_in_depth))
 - [자바스크립트의 스코프와 클로저](javascript_in_depth_1) 
 - [자바스크립트 변수](javascript_in_depth_2) 
 - [프로토타입과 객체지향, 그리고 상속](javascript_in_depth_3) 
@@ -24,10 +24,12 @@
   + [콜백 패턴](javascript_in_depth_13)
   + [커링 패턴](javascript_in_depth_14)
 
-**속 깊은 jQuery** (루비페이퍼 / 원형섭)
+**속 깊은 jQuery** (루비페이퍼 / 원형섭 / [github](https://github.com/stepanowon/deep_jquery))
 + [요소 선택하기](jquery_in_depth_1)
 + [횡단 탐색하기](jquery_in_depth_2)
 + [선택자와 성능](jquery_in_depth_3)
++ [실전예제1 - 연락처 서비스 기능]()
++ [실전예제2 - 이미지 뷰어]()
 
 **자바스크립트 jQuery 완전정복 스터디 1** (위키북스 / 김춘경)
 + [반복문, 함수](javascript_jquery_basic_1_1) 
