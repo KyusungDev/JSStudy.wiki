@@ -28,8 +28,8 @@
 + [요소 선택하기](jquery_in_depth_1)
 + [횡단 탐색하기](jquery_in_depth_2)
 + [선택자와 성능](jquery_in_depth_3)
-+ [실전예제1 - 연락처 서비스 기능]()
-+ [실전예제2 - 이미지 뷰어]()
++ [실전예제 - 연락처 서비스 기능](jquery_in_depth_4)
++ [실전예제 - 이미지 뷰어](jquery_in_depth_5)
 
 **자바스크립트 jQuery 완전정복 스터디 1** (위키북스 / 김춘경)
 + [반복문, 함수](javascript_jquery_basic_1_1) 
