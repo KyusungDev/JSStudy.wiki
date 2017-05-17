@@ -70,10 +70,16 @@ init.prototype = jQuery.fn;
     // this === jQuery.fn.init 객체
     this.each(function(index) {
       // $(this) === DOM 요소 (p)
-      // $(DOM Element) 형태로 다시 검색
-      // jQuery-3.2.1.js - Code Line 3041
-      // HANDLE: $(DOMElement) {...} 부분에서 해당 DOM 요소포함한 jQuery.fn.init 객체를 반환
       $(this).css("border", "4px solid #f00");
+      // $(this)는 다시 새로운 jQuery.fn.init 객체를 생성해 반환한다.
+      // jQuery-3.2.1.js - Code Line 3041
+      /* HANDLE: $(DOMElement)
+	 else if ( selector.nodeType ) {
+	    this[ 0 ] = selector;
+	    this.length = 1;
+            return this;
+          } 
+      */
     })
     // 메서드 체인닝 호출을 위해 this 리턴
     return this;
