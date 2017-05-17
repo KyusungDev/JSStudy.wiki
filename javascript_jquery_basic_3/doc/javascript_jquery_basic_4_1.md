@@ -71,7 +71,7 @@ jQuery 플러그인은 모두 jQuery의 인스턴스 메서드일 뿐이다.
 
 ### 사용자 정의 jQuery 플러그인 만들기
 [실습](https://goo.gl/JEq4O8)  
-[each 실습](https://goo.gl/z21mlz)
+[each 실습](https://goo.gl/z21mlz)  
 [accordion 실습](https://goo.gl/7GvmCT)
  
 ### find, filter, children
