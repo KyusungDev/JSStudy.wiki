@@ -64,7 +64,7 @@ init.prototype = jQuery.fn;
   
 ```js
 // redColor() 동작 과정
-IIFE로 jQuery 변수를 $로 받아서 $.fn(jQuery.fn)에 redColor함수를 추가한다.
+// IIFE로 jQuery 변수를 $로 받아서 $.fn(jQuery.fn)에 redColor함수를 추가한다.
 (function($) {
   $.fn.redColor = function() {
     // this === jQuery.fn.init 객체
