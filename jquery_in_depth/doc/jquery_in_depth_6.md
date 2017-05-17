@@ -13,14 +13,14 @@ $.uniqueSort() | 배열 안에서 중복된 값을 제거하고 정렬한다.<br
 ### 타입 관련 함수
 함수 | 설명
 ---------|----------
-$.isArray(obj) | 객체가 배열인지 확인한다.<br>유사 배열은 false 리턴한다.
+$.isArray(obj) | 객체가 배열인지 확인한다. 유사 배열은 false 리턴한다.
 $.isFunction(obj) | 객체가 함수인지를 확인한다.
-$.isEmptyObject(obj) | 객체가 속성을 하나도 포함하지<br>않은 빈 객체인지 확인한다.
+$.isEmptyObject(obj) | 객체가 속성을 하나도 포함하지 않은 빈 객체인지 확인한다.
 $.isPlainObject(obj) | 객체가 Plain Object인지를 확인한다.<br>Plain Object는 객체 리터럴 또는 Object 생성자 함수로 만들어진 객체를 의미한다.
 $.isWindow(obj) | 객체가 Window 객체인지를 확인한다.
-$.isNumeric(value) | 인자로 전달한 값이 숫자로 변환<br>가능한 형식인지를 확인한다.
+$.isNumeric(value) | 인자로 전달한 값이 숫자로 변환 가능한 형식인지를 확인한다.
 $.isXMLDoc(obj) | 인자로 전달한 객체가 XML 문서 형식인지를 확인한다.
-$.type(obj) | 객체 타입을 문자열로 리턴한다.<br>내장 객체(`date`, `regexp`,...) 타입도 리턴한다.
+$.type(obj) | 객체 타입을 문자열로 리턴한다. 내장 객체(`date`, `regexp`,...) 타입도 리턴한다.
 
 ### 기타 함수
 함수 | 설명
