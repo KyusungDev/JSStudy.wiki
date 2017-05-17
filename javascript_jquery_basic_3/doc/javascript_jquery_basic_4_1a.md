@@ -62,10 +62,10 @@ init.prototype = jQuery.fn;
 
 > 자바스크립트의 생성 규칙은 모든 객체는 자신을 생성한 생성자 함수의 `prototype` 프로퍼티가 가리키는 `prototype` 객체를 자신의 `__proto__` 프로퍼티로 연결한다.
   
-![javascript_jquery_basic_4_1a_2](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_4_1a_2.png)
+![javascript_jquery_basic_4_1a_2](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_4_1a_2.png)  
 
+### $("p").redColor() 동작 과정
 ```js
-// redColor() 동작 과정
 // IIFE로 jQuery 변수를 $로 받아서 $.fn(jQuery.fn)에 redColor함수를 추가한다.
 (function($) {
   $.fn.redColor = function() {
