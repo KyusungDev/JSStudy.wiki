@@ -20,7 +20,7 @@ $.isPlainObject(obj) | 객체가 Plain Object인지를 확인한다.<br>Plain Ob
 $.isWindow(obj) | 객체가 Window 객체인지를 확인한다.
 $.isNumeric(value) | 인자로 전달한 값이 숫자로 변환 가능한 형식인지를 확인한다.
 $.isXMLDoc(obj) | 인자로 전달한 객체가 XML 문서 형식인지를 확인한다.
-$.type(obj) | 객체 타입을 문자열로 리턴한다. 내장 객체(`date`, `regexp`,...) 타입도 리턴한다.
+$.type(obj) | 객체 타입을 문자열로 리턴한다.<br>내장 객체(`date`, `regexp`,...) 타입도 리턴한다.
 
 ### 기타 함수
 함수 | 설명
