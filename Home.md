@@ -49,6 +49,9 @@
 **JavaScript Patterns (패턴 내용만 정리)**  
 + [모듈 패턴](javascript_patterns_1)
 
+**객체지향 사실과 오해** (조영호 / 위키북스)
++ [내용 정리](object_oriented_facts_and_mis)
+
 ## Tips
 + [크롬 동적 디버깅](크롬_동적_디버깅)
 + [SOP, JSON](same_origin_policy)
