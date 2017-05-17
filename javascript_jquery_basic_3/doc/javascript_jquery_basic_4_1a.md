@@ -69,7 +69,7 @@ init.prototype = jQuery.fn;
   $.fn.redColor = function() {
     // this === jQuery.fn.init 객체
     this.each(function(index) {
-      // this === DOM 요소 (p)
+      // #(this) === DOM 요소 (p)
       // $(DOM Element) 형태로 다시 검색
       // jQuery-3.2.1.js - Code Line 3041
       // HANDLE: $(DOMElement) {...} 부분에서 해당 DOM 요소포함한 jQuery.fn.init 객체를 반환
