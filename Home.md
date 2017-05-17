@@ -46,7 +46,7 @@
 + [jQuery 플러그인 제작](javascript_jquery_basic_4_1)  
 + [jQuery 플러그인 제작 - $(selector)는 어떻게 동작하는가?](javascript_jquery_basic_4_1a)  
   
-**JavaScript Patterns (패턴 내용만 정리)**  
+**JavaScript Patterns** (Stefanov, Stoyan / O'Reilly)
 + [모듈 패턴](javascript_patterns_1)
 
 **객체지향 사실과 오해** (조영호 / 위키북스)
