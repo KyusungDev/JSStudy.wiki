@@ -57,7 +57,7 @@ init.prototype = jQuery.fn;
 즉, 다음과 같은 구조가 형성된다.  
 ![javascript_jquery_basic_4_1a_1](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3/images/javascript_jquery_basic_4_1a_1.png)
 
-정리하면, `$("p")`를 실행하면 `jQuery.fn.init` 인스턴스가 생성되며 내부에는 검색된 DOM 요소를 가지게 되고,
+예를들어, `$("p")`를 실행하면 `jQuery.fn.init` 인스턴스가 생성되며 내부에는 검색된 DOM 요소를 가지게 되고,
 `init.prototype`은 `jQuery.fn`를 가리키므로 `jQuery` 객체의 메서드를 사용할 수 있게 된다. (프로토타입 기반의 함수 공유)
 
 > 자바스크립트의 생성 규칙은 모든 객체는 자신을 생성한 생성자 함수의 `prototype` 프로퍼티가 가리키는 `prototype` 객체를 자신의 `__proto__` 프로퍼티로 연결한다.
