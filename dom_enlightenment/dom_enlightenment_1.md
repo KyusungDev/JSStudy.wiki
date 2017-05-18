@@ -92,7 +92,7 @@ dom()이 호출될 때 GetOrMakeDom 함수도 호출되며, dom()에 전달된 �
 })(window);
 ```
 
-## params를 기반으로 DOM 노드 참조를 가진 개체를 채워 반환
+### params를 기반으로 DOM 노드 참조를 가진 개체를 채워 반환
 dom()에 전달된 후 getOrMakeDom()에 전달되는 params 매개변수의 형식은 다양하다. jQuery와 유사하게, 전달되는 값 형식은 다음 중 하나가 될 수 있다.
 - CSS 선택자 문자열
 - HTML 문자열
@@ -184,7 +184,7 @@ params의 문자열을 검증한 다음 params 값이 문자열인 경우 HTML�
 })(window);
 ```
 
-## each() 메서드를 생성하고 체인화된 메서드로 만들기
+### each() 메서드를 생성하고 체인화된 메서드로 만들기
 dom()을 호출하면, prototype 상속을 사용하여 dom.fn에 연결된 것에 접근할 수 있다. jQuery와 별반 다르지 않게, dom.fn에 연결된 메서드는 GetOrMakeDom 생성자 함수에서 생성된 개체상에서 동작한다. 
 
 ```js
@@ -200,7 +200,7 @@ dom.fn.each = function (callback) {
 ```
 each() 메서드는 매개변수로 콜백 함수를 받아 getOrMakeDom 개체 인스턴스의 각 노드 element에 대해 해당 함수를 호출한다. 메서드가 값을 반환하지 않으면, 특정 값 대신 개체를 반환하여 메서드를 체인화 할 수 있다. 기본적으로 GetOrMakeDom 개체를 반환하므로, 이 개체 인스턴스에 대해 다른 메서드를 호출하는 것이 가능하다. each() 메서드를 체인화해서 each()를 호출한 후 다른 메서드를 더 호출할 수 있도록 this를 반환한다.
 
-## html(), append(), text() 메서드 만들기
+### html(), append(), text() 메서드 만들기
 핵심이 되는 each() 메서드를 생성해서 암시적인 반복이 가능해졌으므로, 이제 HTML 문서에서 선택하거나 document fragment를 사용하여 생성한 노드에 대해 동작하는 몇 가지 dom() 메서드들을 만들 수 있게 되었다.
 
 html()과 text()는 매개변수 값을 가지고 메서드가 호출되면, dom.fn.each()를 사용하여 getOrMakeDom 개체 인스턴스 내의 각 element 노드에 대해 루프를 돌면서 innerHTML 값이나 textContent 값을 설정한다. 매개변수가 전달되지 않은 경우, 단순히 getOrMakeDom 개체 인스턴스 내의 첫번째 element 노드의 innerHTML 또는 textContent 값을 반환한다.
@@ -241,15 +241,6 @@ dom.fn.append = function(stringOrObject) {
   });
 }
 ```
-
-
-
-
-
-
-
-
-
 
 [실습 예제](https://goo.gl/nXOEOU)
 [DOM Level](https://developer.mozilla.org/fr/docs/DOM_Levels)
