@@ -50,15 +50,15 @@
   
 하나의 메뉴판 객체는 다수의 메뉴 항목 객체로 구성되어 있다. 메뉴판 타입에서 메뉴 항목 타입 쪽으로 향하는 선에 그려진 속이 찬 마름모는 포함 관계 또는 합성(composition) 관계를 나타내내는 것으로 메뉴 항목이 메뉴판에 포함되다는 사실을 표현한다. 메뉴 항목 좌측 아래의 4라는 숫자는 메뉴판에 포함되는 메뉴 항목이 4개라는 것을 의미한다.
   
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_1.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_1.png)
 
 손님 타입은 메뉴판 타입을 알고 있어야 원하는 커피를 선택할 수 있다. 메뉴판 타입은 손님의 일부가 아니므로 이 관계는 합성 관계가 아니다. 이 경우 타입들 사이의 단순한 선으로 연결한다. 이 처럼 한 타입의 인스턴스가 다른 타입의 인스턴스를 포함하지는 않지만 서로 알고 있어야 할 경우 이를 연관(association) 관계라고 한다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_2.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_2.png)
 
 바리스타 타입은 커피를 제조해야 하므로 커피 타입을 알고 있어야한다. 메뉴판 타입과 커피 타입 중 어떤 것도 바리스타의 일부가 아니므로 이 관계 역시 포함관계는 아니다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_3.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_3.png)
 
 이 그림은 커피 제조와 관련된 객체들을 타입과 관계를 이용해 추상화한 일종의 모델이다. 이처럼 소프트웨어가 대상으로 하는 영역인 도메인을 단순화해서 표현한 모델을 도메인 모델이라고 한다.
 
@@ -69,7 +69,7 @@
 **협력을 설계할 때는 객체가 메시지를 선택하는 것이 아니라 메시지가 객체를 선택하게 해야 한다.** 이 말은 메시지를 먼저 선택하고 그 후에 메시지를 수신하기에 적절한 객체를 선택해야 한다는 것을 의미한다. 이제 메시지를 수신할 객체는 메시지를 처리할 책임을 맡게 되고 객체가 수신하는 메시지는 객체가 외부에 제공하는 공용 인터페이스에 포함된다.
   
 첫번째 메시지는 '커피를 주문하라'일 것이다.  
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_4.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_4.png)
 
 메시지 위에 붙은 화살표는 메시지에 담아 전달될 부가적인 정보인 인자를 의미한다. 
 
@@ -77,40 +77,40 @@
   
 '커피를 주문하라'라는 메시지를 수신할 객체는 무엇인가? 다른 말로 표현해 어떤 객체가 커피를 주문할 책임을 져야 하는가? 당연히 손님일 것이다. 따라서 메시지를 처리할 객체는 손님 타입의 인스턴스다. 이제 손님 객체는 커피를 주문할 책임을 할당 받았다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_11.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_11.png)
 
 손님이 커피를 주문하는 도중에 스스로 할 수 없는 일이 무엇인지 생각해보다. 손님이 할당된 책임을 수행하는 도중에 스스로 할 수 없는 일이 있다면 다른 객체에게 이를 요청해야 한다. 이 요청이 바로 손님 객체에서 외부로 전송되는 메시지를 정의한다.
   
 손님은 메뉴 항목에 대해서는 알지 못한다. 메뉴 항목은 고객의 일부가 아니라 메뉴판의 일부라는 사실을 기억하라. 따라서 고객은 자신이 선택한 메뉴 항목을 누군가가 제공해 줄 것을 요청한다. '메뉴 항목을 찾아라'라는 새로운 메시지의 등장이다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_5.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_5.png)
 
 이 경우 메시지는 '메뉴 이름'이라는 인자를 포함해 함께 전송한다. 화살표 아래에 붙은 손님으로 향하는 작은 화살표는 이 메시지를 수신한 객체가 손님에게 무엇을 응답해야 하는지를 나타낸다. 이 경우 '메뉴 항목을 찾아라' 라는 메시지를 수신한 객체는 '메뉴 이름'에 대응되는 '메뉴 항목'을 반환해야 한다.
   
 메뉴 항목을 찾을 책임을 누구에게 할당하는 것이 좋을까? 메뉴 항목을 가장 잘 알고 있는 객체에게 할당하는 것이 적절할 것이다. 메뉴판 객체는 메뉴 항목 객체를 포함하기 떄문에 이 책임을 처리할 수 있는 가장 적절한 후보다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_6.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_6.png)
 > 현실 속의 메뉴판은 자기 스스로 메뉴 항목을 찾지 않을 것이다. 현실 속에서 메뉴판은 손님에 의해 펼쳐지거나 닫혀지는 수동적인 존재핟. 그러나 객체지향의 세계로 들어오면 수동적인 메뉴판이라는 개념은 더 이상 유효하지 않다. 객체지향 서계에서는 모든 객체들이 능동적이도 자율적인 존재다. 메뉴판은 마치 생명을 가진 존재처럼 자기 스스로 메뉴 항목을 찾는다. 따라서 설계자는 무생물을 생물처럼 **'의인화'** 해야 한다.
 > 소프트웨어 세상 속의 메뉴판은 현실 속의 메뉴판으로부터 모티브를 따왔지만 현실 속의 메뉴판 보다 더 많은 일을 할 수 있다. 소프트웨어 안의 메뉴판은 현실 속의 메뉴판이 제공하는 개념을 기반으로 하기 때문에 어떤 일을 수행하는지 유츄하기가 쉽다. 소프트웨어 객체는 현실 속의 객체를 모방하거나 추상화한 것이 아니다. 단지 의미를 쉽게 유추할 수 있도록 '은유'할 뿐이다.
   
 손님은 자신이 주문한 커피에 대한 메뉴 항목을 얻었으니 이제 메뉴 항목에 맞는 커피를 제조해달라고 요청할 수 있다. 새로운 요청은 새로운 메시지가 필요하다는 행복한 신호다. 손님은 커피를 제조하는 메시지의 인자로 메뉴 항목을 전달하고 반환값으로 제조된 커피를 받아야 한다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_7.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_7.png)
 
 누가 커피를 제조해야 하는가? 당연히 바리스타다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_8.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_8.png)
 
 '커피를 제조하라'는 메시지가 바리스타 객체를 선택했다. 바리스타는 커피를 제조하는 데 필요한 모든 정보를 알고 있다. 아메리카노를 만들기 위한 지식은 바리스타의 상태로, 기술은 바리스타의 행동으로 간주할 수 있다. 이런 관점에서 바리스타는 스스로의 판단과 지식에 따라 행동하는 자율적인 존재다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_9.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_9.png)
 
 커피 주문을 위한 협력은 이제 바리스타가 새로운 커피를 만드는 것으로 끝난다. 협력에 필요한 객체의 종류와 책임, 주고 받아야 하는 메시지에 대한 대략적인 윤곽이 잡혔다. 남은 일은 메시지를 정제함으로써 각 개체의 인터페이스를 구현 가능할 정도로 상세하게 정제하는 것이다.
 
 ## 인터페이스 정리하기
 우리가 힘들여 얻어낸 것은 객체들의 인터페이스다. **객체가 수신한 메시지가 객체의 인터페이스를 결정한다는 사실을 기억하라.** 메시지가 객체를 선택했고, 선택된 객체는 메시지를 자신의 인터페이스로 받아들인다.
   
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_10.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_10.png)
 
 각 객체를 협력이라는 문맥에서 떼어내어 수신 가능한 메시지만 추려내면 객체의 인터페이스가 된다. 객체가 어떤 메시지를 수신할 수 있다는 것은 그 객체의 인터페이스 안에 메시지에 해당하는 오퍼레이션이 존재하다는 것을 의미한다.
   
@@ -144,7 +144,7 @@ class Coffee {
 클래스의 인터페이스를 식별했으므로 이제 오퍼레이션을 수행하는 방법을 메서드로 구현하자.
 먼저 `Customer`의 협력을 살펴보자. `Customer`는 `Menu`에게 `menuName`에 해당하는 `MenuItem`을 찾아달라고 요청해야 한다. 그리고 `MenuItem`을 받아 이를 `Barista`에게 전달해서 원하는 커피를 제조하도록 요청해야 한다. 
   
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_9.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_9.png)
 
 문제는 `Customer`가 어떻게 `Menu`객체와 `Barista` 객체에 접근할 것이냐다. 객체가 다른 객체에게 메시지를 전송하기 위해서는 먼저 객체에 대한 참조를 얻어야 한다. 
   
@@ -230,7 +230,7 @@ public class MenuItem {
 
 커피 전문점 코드를 클래스 다이어그램을 나타낸 것이다. 몇 가지 사소한 관계는 생략했지만 커피 전문점을 구성하는 중요한 측면은 모두 포함하고 있다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/object_oriented_facts_and_mis/object_oriented_facts_and_mis_12.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/object_oriented_facts_and_mis/object_oriented_facts_and_mis_12.png)
 
 > MenuItem의 인터페이스를 구성하는 오퍼레잉션들을 MenuItem을 구현하는 단계에 와서야 식별했다는 점을 눈여겨보기 바란다. 이것은 부끄러워해야 할 일이 아니다. 인터페이스는 객체가 다른 객체와 직접적으로 상호작용하는 통로다. 인터페이스를 통해 실제 상호작용을 해보지 않은 채 인터페이스의 모습을 정확하게 예측하는 것은 불가능에 가깝다.  설계를 간단히 끝내고 최대한 빨리 구현에 돌입하라. 머릿속에 객체의 협력 구조가 번뜩인다면 그대로 코드를 구현하기 시작하다. 설계가 제대로 그려지지 않는다면 고민하지 말고 실제로 코드를 작성해가면서 협력의 전체적인 밑그림을 그려보라. 테스트-주도 설계로 코드를 구현하는 사람들이 하는 작업이 바로 이것이다. 그들은 테스트 코드를 작성해 가면서 협력을 설계한다.
 
