@@ -242,8 +242,8 @@ dom.fn.append = function(stringOrObject) {
 }
 ```
 
-[실습 예제](https://goo.gl/nXOEOU)
-[DOM Level](https://developer.mozilla.org/fr/docs/DOM_Levels)
-[DOM(Document Object Model)](http://www.incodom.kr/DOM)
+[실습 예제](https://goo.gl/nXOEOU)  
+[DOM Level](https://developer.mozilla.org/fr/docs/DOM_Levels)  
+[DOM(Document Object Model)](http://www.incodom.kr/DOM)  
 
 
