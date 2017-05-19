@@ -44,7 +44,7 @@ jQuery 유틸리티는 단순한 jQuery의 클래스 메서드이다.
 두개 이상의 객체의 내용을 첫번째 객체로 병합한다.  
     > [jQuery.extend()](http://api.jquery.com/jQuery.extend/)  
 
-- **data()**
+- **data()**  
 해당 엘리먼트에 Javascript Type의 value를 로 저장하거나 저장되어있는 데이터를 읽어온다.  
     > [jQuery: data() 이해와 활용](http://www.nextree.co.kr/p10155/)
 
