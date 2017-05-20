@@ -34,9 +34,7 @@ jQuery 유틸리티는 단순한 jQuery의 클래스 메서드이다.
 
 - **proxy()**  
 함수 내부의 this를 특정 객체로 변환한다.  
-
-    > [this에서 발생하는 문제](https://goo.gl/XG8Y8Q)  
-    > [문제 해결 방법](https://goo.gl/vtGLIk)  
+    > [this에서 발생하는 문제](https://goo.gl/rDZH1D)  
     > [Function.prototype.bind](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Function/bind)  
     > [JavaScript 프록시(Proxy)](https://hyunseob.github.io/2016/08/17/javascript-proxy/)  
 
