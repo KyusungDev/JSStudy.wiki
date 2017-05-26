@@ -259,8 +259,7 @@ console.log(fun); // function ()
 실행 컨텍스트가 생성되는 경우는 전역 코드, eval() 실행, 함수 안의 코드를 실행하는 경우이다.
 이 실행 컨텍스트는 코드 실행에 필요한 여러가지 정보를 담고 있는데 정보란 대부분의 경우 함수를 뜻한다.
   
-자바스크립트는 일종의 호출 스택(Call Stack)을 가지고 있는데, 이 곳에 실행 컨텍스트가 쌓인다. 이 호출 스택의 최상단에 위치한 실행 컨텍스트가 
-현재 실행되고 있는 실행 컨텍스트가 되는 것이다.
+자바스크립트는 일종의 호출 스택(Call Stack)을 가지고 있는데, 이 곳에 실행 컨텍스트가 쌓인다. 이 호출 스택의 최상단에 위치한 실행 컨텍스트가 현재 실행되고 있는 실행 컨텍스트가 되는 것이다.
 
 ![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_core/javascript_core_1.png)
 
@@ -271,7 +270,7 @@ console.log(fun); // function ()
 
 ![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_core/javascript_core_2.png)
 
-위의 코드를 실행하게 되면 함수 abcFunction의 실행 구문에서 위와 같은 실행 컨텍스트가 생성된다.   
+위 코드를 실행하면 함수 abcFunction의 실행 구문에서 위와 같은 실행 컨텍스트가 생성된다.  
 생성 순서는 다음과 같다.  
 1) 활성화 객체 생성
 2) arguments 객체 생성
