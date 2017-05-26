@@ -68,7 +68,7 @@ var add = new Function('x', 'y', 'return x + y');
    + 동적으로 프로퍼티를 생성 및 할당 기능
     
 이 같은 특징으로 자바스크립트에서는 함수를 [[일급 객체(First Class)]] 라고 부른다.  
-일급 객체는 위에 나열한 기능을 모두 만족하는 객체를 말한다.  
+1급 객체는 위에 나열한 기능을 모두 만족하는 객체를 말한다.  
 
 > **1급 객체(First class object)의 조건**
 > + 변수나 데이터 구조안에 담을 수 있다.
@@ -135,9 +135,9 @@ var a = "1";
 }
 ```
   
-- 즉시 실행 함수 ([IIFE:Immediately-invoked function expression](http://chanlee.github.io/2014/01/11/understand-javascript-iife/))
+- 즉시 실행 함수 ([IIFE:Immediately-invoked function expression](http://chanlee.github.io/2014/01/11/understand-javascript-iife/))  
 함수를 정의함과 동시에 실행하는 함수  
-최초에 한번의 실행만을 필요로 하는 초기화 코드 부분에 사용
+최초에 한번의 실행만을 필요로 하는 초기화 코드 부분에 사용  
 변수를 전역으로 선언하는것을 피하기 위해 라이브러리 구현시 사용
 
 ```js
@@ -157,17 +157,18 @@ var a = "1";
 메소드를 수행하기 위해서는 해당 메소드를 가지고 있는 객체를 통해서만 수행 가능하다.  
 
 > 클래스 : 객체를 정의하기 위한 문법
-> 객체(실체화 되기전) : 인스턴스(실체화 된 후) 
-> 객체의 인스턴스화 : 객체를 실제 사용가능하도록 만듬 (``` new Object(); ```)
-> 객체의 속성 / 프로퍼티 : 멤버 함수(메소드), 멤버 변수
+> 객체(실체화 되기전) : 인스턴스(실체화 된 후)   
+> 객체의 인스턴스화 : 객체를 실제 사용가능하도록 만듬 (``` new Object(); ```)  
+> 객체의 속성 / 프로퍼티 : 멤버 함수(메소드), 멤버 변수  
 
 ## 호이스팅(hoisting)
-호이스팅의 뜻은 들어올림, 끌어올림이고 자바스크립트는 컴파일 과정에서 변수와 함수를 호이스팅 한다.
+호이스팅의 단어 뜻은 들어올림, 끌어올림이다.  
+자바스크립트는 컴파일 과정에서 변수와 함수를 호이스팅(끌어올림) 한다.
 
 ### 변수 호이스팅
 자바스크립트 엔진이 자바스크립트 구문을 해석할 때 유효 범위 안의 최상단으로 변수 선언을 끌어올린다.
 선언문은 항상 자바스크립트 엔진에서 최우선으로 해석하고, 할당문은 프로그램 동작과정에서 실행 된다.
-> 선언(Declaration)과 할당(Assignment)를 이해해야 한다.
+> 선언(Declaration)과 할당(Assignment)을 이해해야 한다.
 
 ```js
 function hoistingExam(){  
@@ -200,7 +201,7 @@ hoistingExam();
 var value = 30;  
 function hoistingExam(){  
     console.log("value=" + value); 
-    var value =10; 
+    var value = 10; 
     console.log("value=" + value); 
 }
 hoistingExam();  
@@ -283,17 +284,17 @@ console.log(fun); // function ()
 
 ## 스코프와 클로저
 ### 스코프
-스코프를 직역하면 영역, 범위라는 뜻이다. 프로그램 언어에서의 유효범위는 어느 범위까지 참조하는지. 즉, 변수와 매개변수(parameter)의 접근성과 생존기간을 뜻한다. 
+스코프를 직역하면 영역, 범위라는 뜻이다. 프로그램 언어에서의 유효범위는 어느 범위까지 참조하는지. 즉, 변수와 매개변수(parameter)의 접근성과 생존기간을 뜻한다.  
 [참조 : 스코프와 클로저](https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth_1)
 
 ### 클로저
-특정 함수가 참조하는 변수들이 선언된 렉시컬 스코프(lexical scope : 정적 유효 범위/ 즉, 정의된 환경)는 계속 유지되는데, 그 함수와 스코프를 묶어서 클로저라고 한다.
+특정 함수가 참조하는 변수들이 선언된 렉시컬 스코프(lexical scope : 정적 유효 범위/ 즉, 정의된 환경)는 계속 유지되는데, 그 함수와 스코프를 묶어서 클로저라고 한다.  
 [참조 : 스코프와 클로저](https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth_1)
 
 > Lexical Scoping은 다른 말로 Static Scoping 이라고도 한다. 한 변수의 스코프가 그 변수가 정의된 블럭 내부에서만 유효한 변수 참조 방법을 말한다.
 
 ## this
-자바스크립트에서 this는 함수나 스코프 기반으로 결정되는 것이 아니라 [[호출 방법]]에 따라 변경된다.
+자바스크립트에서 this는 함수나 스코프 기반으로 결정되는 것이 아니라 **호출 방법**에 따라 변경된다.
 함수 호출시에 선행 부모가 없는 경우에는 일반적으로 브라우저의 global object인 window 객체가 부모가 된다.
   
 자바스크립트의 모든 함수 호출은 내부적으로든 명시적으로든 call()/apply()를 이용하는데, 다음과 같은 호출시에 모든 this는 someThing이다.
