@@ -285,10 +285,12 @@ console.log(fun); // function ()
 ## 스코프와 클로저
 ### 스코프
 스코프를 직역하면 영역, 범위라는 뜻이다. 프로그램 언어에서의 유효범위는 어느 범위까지 참조하는지. 즉, 변수와 매개변수(parameter)의 접근성과 생존기간을 뜻한다.  
+
 [참조 : 스코프와 클로저](https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth_1)
 
 ### 클로저
 특정 함수가 참조하는 변수들이 선언된 렉시컬 스코프(lexical scope : 정적 유효 범위/ 즉, 정의된 환경)는 계속 유지되는데, 그 함수와 스코프를 묶어서 클로저라고 한다.  
+
 [참조 : 스코프와 클로저](https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth_1)
 
 > Lexical Scoping은 다른 말로 Static Scoping 이라고도 한다. 한 변수의 스코프가 그 변수가 정의된 블럭 내부에서만 유효한 변수 참조 방법을 말한다.
@@ -307,6 +309,6 @@ console.log(fun); // function ()
 [예제 : 중첩 함수에서의 this](https://goo.gl/tWc8C4)
 [예제 : 여러 상황에서의 this](https://goo.gl/35UDp8)
 
-## prototype과 rototype chaining을 활용한 class 구현
+## prototype과 prototype chaining을 활용한 class 구현
 [참조 : 프로토타입을 통한 공유](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3_3a)
 
