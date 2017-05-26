@@ -4,8 +4,8 @@
 ### 원시(기본) 타입(primitive type)
 Type| Value
 ---------|----------
- Boolean | true `||` false
- Number | 정수 || 실수
+ Boolean | true, false
+ Number | 정수, 실수
  String | "문자열"
  Null | null
  Undefined | undefined
