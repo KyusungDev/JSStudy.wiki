@@ -306,8 +306,8 @@ console.log(fun); // function ()
 - someFunction.call(someThing, arg1, arg2, argN)
 - someFunction.apply(someThing, [arg1, arg2, argN])
 
-[예제 : 중첩 함수에서의 this](https://goo.gl/tWc8C4)
-[예제 : 여러 상황에서의 this](https://goo.gl/35UDp8)
+[예제 : 중첩 함수에서의 this](https://goo.gl/tWc8C4)  
+[예제 : 여러 상황에서의 this](https://goo.gl/35UDp8)  
 
 ## prototype과 prototype chaining을 활용한 class 구현
 [참조 : 프로토타입을 통한 공유](https://github.com/KyusungDev/JSStudy/wiki/javascript_jquery_basic_3_3a)
