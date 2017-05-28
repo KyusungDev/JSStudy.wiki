@@ -251,7 +251,7 @@ var fun = function hello() { console.log('g'); };
 console.log(fun); // function () 
 ```
 
-[참조 : 자바스크립트 호이스팅](http://asfirstalways.tistory.com/197)
+[참조 : 자바스크립트 호이스팅](http://asfirstalways.tistory.com/197)  
 [참조 : Javascript Scope의 이해 - 호이스팅](http://www.nextree.co.kr/p7363/)
 
 ## 실행 컨텍스트 (Execution Context)
