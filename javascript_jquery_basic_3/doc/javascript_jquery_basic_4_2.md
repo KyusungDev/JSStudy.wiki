@@ -3,7 +3,7 @@
 ## 플러그인 만들기
 참고 예제 : [Material Design Hierarchical Display](http://zavoloklom.github.io/material-design-hierarchical-display/)
 
-- 무엇을 만들것인가?  
+- 어떤걸 만들까?
   만드는 것에 대한 구체적인 생각
 
 - 프로토타입의 구현 (https://goo.gl/JBPY5p)
