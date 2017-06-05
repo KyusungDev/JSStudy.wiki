@@ -13,7 +13,8 @@
 + [클래스 중급 - 콜론을 사용하는 이유, 중첩함수에서의 this 바인딩](javascript_jquery_basic_3_3b)  
 + [jQuery 플러그인 제작](javascript_jquery_basic_4_1)  
 + [jQuery 플러그인 제작 - $(selector)는 어떻게 동작하는가?](javascript_jquery_basic_4_1a)  
-  
++ [플러그인 만들기 및 이벤트 위임](javascript_jquery_basic_4_2)
+
 **속 깊은 자바스크립트** (루비페이퍼 / 양성익 / [github](https://github.com/unikys/javascript_in_depth))
 - [자바스크립트의 스코프와 클로저](javascript_in_depth_1) 
 - [자바스크립트 변수](javascript_in_depth_2) 
@@ -56,9 +57,7 @@
 **DOM을 깨우치다** (Cody Lindley / O'Reilly / [github](https://github.com/codylindley))
 + [dom.js 만들기: jQuery 유사 DOM 라이브러리](dom_enlightenment_1)
 
-## 기타
+## Tips
 + [크롬 동적 디버깅](크롬_동적_디버깅)
 + [SOP, JSON](same_origin_policy)
-
-## 자바스크립트 내용 정리
-+ [내용 정리](javascript_core)  
++ [자바스크립트 내용 정리](javascript_core)
