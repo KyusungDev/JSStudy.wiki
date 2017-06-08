@@ -57,8 +57,7 @@
 **DOM을 깨우치다** (Cody Lindley / O'Reilly / [github](https://github.com/codylindley))
 + [dom.js 만들기: jQuery 유사 DOM 라이브러리](dom_enlightenment_1)
 
-***
-### 기타
+## 기타
 + [크롬 동적 디버깅](크롬_동적_디버깅)
 + [SOP, JSON](same_origin_policy)
 + [자바스크립트 내용 정리](javascript_core)
