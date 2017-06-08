@@ -10,7 +10,7 @@ https://brunch.co.kr/@skykamja24/56
 http://www.evolutionoftheweb.com/?hl=en  
 
 ## 프론트엔드와 백엔드: 뭐가 될 것인가?
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/frontend_and_backend_developer_1.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/frontend_and_backend_developer_1.jpg)
 
 화면에서 데이터를 처리하는 서버단에서의 작업은 대부분 JSP, ASP, PHP등으로 구현되어 있었다.  
 그런데, Node.js의 등장으로 Javascript를 이용해 서버를 개발하고 DB를 사용할 수 있게 되었다.  
@@ -22,8 +22,6 @@ http://www.evolutionoftheweb.com/?hl=en
 - [프론트엔드, 백엔드 그리고 풀스택 이란?](http://wwst.tistory.com/52)
 
 ## 학습계획: 무엇을 해야할까?
-HTML, CSS, JavaScript
-
 ### 웹 개발자 로드맵 - 2017
 ![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/frontend_and_backend_developer_2.png)
 ![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/frontend_and_backend_developer_3.png)
