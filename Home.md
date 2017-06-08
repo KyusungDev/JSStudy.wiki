@@ -16,9 +16,6 @@
 + [플러그인 만들기 및 이벤트 위임](javascript_jquery_basic_4_2)
 
 **처음만나는 자바스크립트** (가노 스케하루 / 제이펍)
-- [시작하기](beginning_javascript)
-- [브라우저의 동작](how_browsers_work)
-- [유니코드](about_unicode)
 
 **속 깊은 자바스크립트** (루비페이퍼 / 양성익 / [github](https://github.com/unikys/javascript_in_depth))
 - [자바스크립트의 스코프와 클로저](javascript_in_depth_1) 
@@ -66,3 +63,6 @@
 + [크롬 동적 디버깅](크롬_동적_디버깅)
 + [SOP, JSON](same_origin_policy)
 + [자바스크립트 내용 정리](javascript_core)
+- [웹의 변화](beginning_javascript)
+- [브라우저의 동작](how_browsers_work)
+- [유니코드](about_unicode)
