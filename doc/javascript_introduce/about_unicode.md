@@ -41,7 +41,7 @@ UTF-8은 Universal Coded Character Set + Transformation Format – 8-bit 의 약
 
 UTF-8 인코딩은 유니코드 한 문자를 나타내기 위해 1바이트에서 4바이트까지를 사용한다.
 
-## UTF-8 인코딩
+### UTF-8 인코딩
 '가'를 UTF-8로 표기하려면 범위상 `1110xxxx 10xxxxxx 10xxxxxx`에 해당한다.  
 '가'가 매핑된 유니코드 테이블의 값은 `U+AC00`이다.   
 (https://unicode-table.com/en/#AC00)
