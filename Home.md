@@ -16,7 +16,7 @@
 + [플러그인 만들기 및 이벤트 위임](javascript_jquery_basic_4_2)
 
 **처음만나는 자바스크립트** (가노 스케하루 / 제이펍)
-- [시작하기](javascript_introduce)
+- [시작하기](beginning_javascript)
 - [브라우저의 동작](how_browsers_work)
 - [유니코드](about_unicode)
 
