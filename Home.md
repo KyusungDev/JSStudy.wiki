@@ -64,7 +64,7 @@
 + [SOP, JSON](same_origin_policy)
 + [자바스크립트 내용 정리](javascript_core)
 
-## 기본
+## 기초 지식
 - [자바스크립트 시작하기](beginning_javascript)
 - [브라우저의 동작](how_browsers_work)
 - [유니코드](about_unicode)
