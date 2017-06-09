@@ -35,6 +35,12 @@ V8은 독일 구글 개발 센터에서 만들어진 JavaScript 엔진이다. �
 ![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/how_browsers_work_2.png)
 
 ### 브라우저의 동작 원리
+브라우저의 주요 기능은 사용자가 참조하고자 하는 웹페이지를 서버에 요청하고 응답을 받아 브라우저 표시하는 것이다. 
+브라우저는 서버로부터 html, css, javascript 파일을 응답받는다. html, css파일은 렌더링 엔진의 HTML 파서와 CSS 파서에 의해 
+파싱되어 DOM, CSSOM 트리로 변환되고 렌더 트리로 결합된다.
+  
+HTML 파서는 script 태그를 만나면 DOM 생성 프로세스를 중지하고 자바스크립트 엔진에 제어 권한을 넘긴다. 자바스크립트 엔진이 실행이 완료된 후 브라우저가 중지했던 시점부터 DOM 생성을 재개한다. 이것은 script 태그의 위치에 의해 DOM 생성이 지연될 수 있음을 의미한다.
+
 ![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/how_browsers_work_3.png)
 ---
 ### 참고
@@ -44,3 +50,4 @@ V8은 독일 구글 개발 센터에서 만들어진 JavaScript 엔진이다. �
 - [How the V8 engine works?](https://medium.com/@mjkim111/번역-how-the-v8-engine-works-6ca056d249aa)
 - [Performance Tips for JavaScript in V8](https://www.html5rocks.com/ko/tutorials/speed/v8/)
 - [브라우저 어떻게 동작하는가?](http://d2.naver.com/helloworld/59361)
+- [Javascript async](http://poiemaweb.com/js-async)
