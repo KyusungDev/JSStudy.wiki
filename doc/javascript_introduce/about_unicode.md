@@ -39,9 +39,18 @@ ISO 10646 표준의 정식 이름은 국제 문자 집합(UCS, Universal Charact
 UTF-8은 유니코드를 위한 가변 길이 문자 인코딩 방식 중 하나로, 켄 톰프슨과 롭 파이크가 만들었다. 
 UTF-8은 Universal Coded Character Set + Transformation Format – 8-bit 의 약자이다. 
 
-UTF-8 인코딩은 유니코드 한 문자를 나타내기 위해 1바이트에서 4바이트까지를 사용한다.
+UTF-8 인코딩은 유니코드 한 문자를 나타내기 위해 한Byte에서 네Byte까지를 사용한다.
+- 한Byte는 ASCII 에 명시된 케릭터 128개 표현이 가능하다. (쉽게 알파벳)
+- 두Byte는 그리스아, 히브리어, 등등 라틴계통 언어나 몇가지 계통 언어 표현이 가능하다.
+- 세Byte는 일반적인 다국어 표현이 가능하다. (즉 한글의 범주다!)
+- 네Byte는 일반적으로 잘 안쓰이는 글들의 표현이 가능하다. 
+
+출처: http://kkckc.tistory.com/55 [kkckc의 일상]
 
 ### UTF-8 인코딩
+UTF-8에서 한글을 사용하기 위해서는 세Byte가 필요하다.
+왜 세Byte가 필요할까?
+
 '가'를 UTF-8로 표기하려면 범위상 `1110xxxx 10xxxxxx 10xxxxxx`에 해당한다.  
 '가'가 매핑된 유니코드 테이블의 값은 `U+AC00`이다.   
 (https://unicode-table.com/en/#AC00)
