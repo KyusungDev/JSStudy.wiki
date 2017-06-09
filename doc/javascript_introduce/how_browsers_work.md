@@ -34,6 +34,8 @@ V8은 독일 구글 개발 센터에서 만들어진 JavaScript 엔진이다. �
 ### 브라우저의 주요 구성요소
 ![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/how_browsers_work_2.png)
 
+### 브라우저의 동작 원리
+![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/how_browsers_work_3.png)
 ---
 ### 참고
 - [컴파일러](https://ko.wikipedia.org/wiki/%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC)
