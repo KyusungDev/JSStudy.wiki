@@ -41,7 +41,7 @@ V8은 독일 구글 개발 센터에서 만들어진 JavaScript 엔진이다. �
   
 HTML 파서는 script 태그를 만나면 DOM 생성 프로세스를 중지하고 자바스크립트 엔진에 제어 권한을 넘긴다. 자바스크립트 엔진이 실행이 완료된 후 브라우저가 중지했던 시점부터 DOM 생성을 재개한다. 이것은 script 태그의 위치에 의해 DOM 생성이 지연될 수 있음을 의미한다.
 
-![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/how_browsers_work_3.png)
+![](https://github.com/KyusungDev/JSStudy/wiki/doc/javascript_introduce/images/how_browsers_work_4.png)
 ---
 ### 참고
 - [컴파일러](https://ko.wikipedia.org/wiki/%EC%BB%B4%ED%8C%8C%EC%9D%BC%EB%9F%AC)
