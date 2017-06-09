@@ -69,7 +69,6 @@ EA             B0            80
 결과적으로 한글은 3바이트를 사용하는 것을 알수 있다.
 
 실습 : https://goo.gl/GWjlch
-https://jsbin.com/qeweqohugo/edit?html,js,console,output
 
 ---
 ### 참고
