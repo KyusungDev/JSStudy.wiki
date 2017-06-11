@@ -1,20 +1,20 @@
 ## Learn JavaScript
 
 **자바스크립트 jQuery 완전정복 스터디 1** (위키북스 / 김춘경)
-+ [반복문, 함수](javascript_jquery_basic_1_1) 
-+ [함수 중급, 클로저](javascript_jquery_basic_1_2) 
-+ [자바스크립트 코어 라이브러리](javascript_jquery_basic_1_3) 
+- [반복문, 함수](javascript_jquery_basic_1_1) 
+- [함수 중급, 클로저](javascript_jquery_basic_1_2) 
+- [자바스크립트 코어 라이브러리](javascript_jquery_basic_1_3) 
 
 **자바스크립트 jQuery 완전정복 스터디 3** (위키북스 / 김춘경) 
-+ [내용 복습](javascript_jquery_basic_3_1) 
-+ [클래스 기초](javascript_jquery_basic_3_2)  
-+ [클래스 중급](javascript_jquery_basic_3_3)
-+ [클래스 중급 - 프로토타입 공유에 대해서](javascript_jquery_basic_3_3a)
-+ [클래스 중급 - 콜론을 사용하는 이유, 중첩함수에서의 this 바인딩](javascript_jquery_basic_3_3b)  
-+ [jQuery 플러그인 제작](javascript_jquery_basic_4_1)  
-+ [jQuery 플러그인 제작 - $(selector)는 어떻게 동작하는가?](javascript_jquery_basic_4_1a)  
-+ [플러그인 만들기 및 이벤트 위임](javascript_jquery_basic_4_2)
-+ [객체지향 프로그래밍](javascript_jquery_basic_5_1)
+- [내용 복습](javascript_jquery_basic_3_1) 
+- [클래스 기초](javascript_jquery_basic_3_2)  
+- [클래스 중급](javascript_jquery_basic_3_3)
+- [클래스 중급 - 프로토타입 공유에 대해서](javascript_jquery_basic_3_3a)
+- [클래스 중급 - 콜론을 사용하는 이유, 중첩함수에서의 this 바인딩](javascript_jquery_basic_3_3b)  
+- [jQuery 플러그인 제작](javascript_jquery_basic_4_1)  
+- [jQuery 플러그인 제작 - $(selector)는 어떻게 동작하는가?](javascript_jquery_basic_4_1a)  
+- [플러그인 만들기 및 이벤트 위임](javascript_jquery_basic_4_2)
+- [객체지향 프로그래밍](javascript_jquery_basic_5_1)
 
 **처음만나는 자바스크립트** (가노 스케하루 / 제이펍 / [github](https://github.com/Jpub/FirststepJavascript))
 
@@ -36,34 +36,35 @@
   + [커링 패턴](javascript_in_depth_14)
 
 **속 깊은 jQuery** (루비페이퍼 / 원형섭 / [github](https://github.com/stepanowon/deep_jquery))
-+ [요소 선택하기](jquery_in_depth_1)
-+ [횡단 탐색하기](jquery_in_depth_2)
-+ [선택자와 성능](jquery_in_depth_3)
-+ [실전예제 - 연락처 서비스 기능](jquery_in_depth_4)
-+ [실전예제 - 이미지 뷰어](jquery_in_depth_5)
-+ [유틸리티 함수와 지연객체](jquery_in_depth_6)
+- [요소 선택하기](jquery_in_depth_1)
+- [횡단 탐색하기](jquery_in_depth_2)
+- [선택자와 성능](jquery_in_depth_3)
+- [실전예제 - 연락처 서비스 기능](jquery_in_depth_4)
+- [실전예제 - 이미지 뷰어](jquery_in_depth_5)
+- [유틸리티 함수와 지연객체](jquery_in_depth_6)
 
 **자바스크립트를 말하다** (한빛미디어 / 악셀 라우슈마이어)
-+ [내용 정리](speak_javascript_1)
+- [내용 정리](speak_javascript_1)
 
 **인사이드 자바스크립트** (한빛미디어 / 송형주, 고현준)
-+ [함수](inside_javascript_1) 
-+ [프로토타입 체이닝](inside_javascript_2)
-+ [실행 컨텍스트](inside_javascript_3) 
+- [함수](inside_javascript_1) 
+- [프로토타입 체이닝](inside_javascript_2)
+- [실행 컨텍스트](inside_javascript_3) 
 
 **JavaScript Patterns** (Stefanov, Stoyan / O'Reilly)
-+ [모듈 패턴](javascript_patterns_1)
+- [모듈 패턴](javascript_patterns_1)
 
 **객체지향 사실과 오해** (조영호 / 위키북스)
-+ [내용 정리](object_oriented_facts_and_mis)
+- [내용 정리](object_oriented_facts_and_mis)
 
 **DOM을 깨우치다** (Cody Lindley / O'Reilly / [github](https://github.com/codylindley))
-+ [dom.js 만들기: jQuery 유사 DOM 라이브러리](dom_enlightenment_1)
+- [dom.js 만들기: jQuery 유사 DOM 라이브러리](dom_enlightenment_1)
 
 ## 기타
-+ [크롬 동적 디버깅](크롬_동적_디버깅)
-+ [SOP, JSON](same_origin_policy)
-+ [자바스크립트 내용 정리](javascript_core)
+- [크롬 동적 디버깅](크롬_동적_디버깅)
+- [SOP, JSON](same_origin_policy)
+- [자바스크립트 내용 정리](javascript_core)
+- [jQuery 이벤트 동작](jquery_event_handling)
 
 ## 기초 지식
 - [자바스크립트 시작하기](beginning_javascript)
