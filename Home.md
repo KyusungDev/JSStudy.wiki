@@ -66,7 +66,7 @@
 - [자바스크립트 내용 정리](javascript_core)
 - [jQuery 이벤트 동작](jquery_event_handling)
 
-## 기초 지식
+## 기초
 - [자바스크립트 시작하기](beginning_javascript)
 - [브라우저의 동작](how_browsers_work)
 - [유니코드](about_unicode)
