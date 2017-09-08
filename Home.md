@@ -64,7 +64,7 @@
 - [내용 정리](front_end_develoment_1)
 
 **ECMAScript 6** (김영보 / 루비페이퍼)
-- [개요](ecmascript_1_1.md)
+- [개요](ecmascript_1_1)
 
 ## 기타
 - [크롬 동적 디버깅](크롬_동적_디버깅)
