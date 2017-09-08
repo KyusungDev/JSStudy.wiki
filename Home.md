@@ -63,6 +63,9 @@
 **프런트엔드 개발 시작하기** (주우영 / 위키북스) 
 - [내용 정리](front_end_develoment_1)
 
+**ECMAScript 6** (김영보 / 루비페이퍼)
+- [개요](ecamscript_1_1.md)
+
 ## 기타
 - [크롬 동적 디버깅](크롬_동적_디버깅)
 - [SOP, JSON](same_origin_policy)
