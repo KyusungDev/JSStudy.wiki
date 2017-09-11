@@ -65,14 +65,14 @@ ECMA 인터내셔널의 기술 규격서
 - [ES8 New Features](https://hackernoon.com/es8-was-released-and-here-are-its-main-new-features-ee9c394adf66)
 
 ## 스코프
-https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth_1
+- [스코프와 클로저 정리 내용](https://github.com/KyusungDev/JSStudy/wiki/javascript_in_depth_1)
 
 ## 스코프 체인 문제
-[var 문제점](https://goo.gl/nATcCX)
-[해결 방법](https://goo.gl/aAgGKo)
-[let 해결](https://goo.gl/K8q1Ba)
+- [var 문제점](https://goo.gl/nATcCX)
+- [해결 방법](https://goo.gl/aAgGKo)
+- [let 해결](https://goo.gl/K8q1Ba)
 
 ## 호이스팅
-https://github.com/KyusungDev/JSStudy/wiki/javascript_core#%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85hoisting
+- [호이스팅 정리내용](https://github.com/KyusungDev/JSStudy/wiki/javascript_core#%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85hoisting)
 
 참조: [6.1 ECMAScript6 - let, const](http://poiemaweb.com/es6-block-scope)
