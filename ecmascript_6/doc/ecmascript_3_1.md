@@ -117,11 +117,76 @@ Array, Map, Set이 `for-of` 구문으로 순회가 가능한것은 공통적으�
 - [ES6 In Depth: 이터레이터(iterator)와 for-of 루프 구문](http://hacks.mozilla.or.kr/2015/08/es6-in-depth-iterators-and-the-for-of-loop/)
 - [ES6 Iterators in Depth](https://ponyfoo.com/articles/es6-iterators-in-depth)
 
-## default, spread, rest
-http://hacks.mozilla.or.kr/2015/08/es6-in-depth-rest-parameters-and-defaults/
+## default parameter
+함수호출시 함수의 파라메터들을 모두 채울필요가 없는 경우 사용한다.
+특별히 값을 전달하지 않을 경우 undefined였지만 ES6에서는 임의의 새로운 값을 지정할 수 있게 하는 새로운 방법을 제공한다.  
+
+```js
+function animalSentence(animals2="tigers", animals3="bears") {
+    return `Lions and ${animals2} and ${animals3}! Oh my!`;
+}
+```
+
+디폴트 값은 함수를 호출하는 시점에 계산되므로 아래처럼 사용가능하다!
+```js
+function animalSentenceFancy(animals2="tigers",
+    animals3=(animals2 == "bears") ? "sealions" : "bears")
+{
+  return `Lions and ${animals2} and ${animals3}! Oh my!`;
+}
+```
+
+디폴트값을 지정하지 않은 경우 암묵적으로 undefined이다.
+```js
+function myFunc(a=42, b) {...}
+> function myFunc(a=42, b=undefined) {...}
+```
+
+## rest parameter
+레스트 파라메터는 가변인자를 가진 function을 작성하기 위한 ES6의 새로운 문법이다.  
+전통적인 방식으로 구현한 코드는 아래와 같다.
+```js
+function containsAll(haystack) {
+  for (var i = 1; i < arguments.length; i++) {
+    var needle = arguments[i];
+    if (haystack.indexOf(needle) === -1) {
+      return false;
+    }
+  }
+  return true;
+}
+```
+
+가변인자를 사용하기 위해 `arguments`를 사용했다. `arguments`는 가독성이 떨어지며, 객체를 순회할 때 인덱스가 1부터 시작한다.
+레스트 파라메터는 이런 2가지 단점을 보완한다.
+
+```
+// In ES6
+function containsAll(haystack, ...needles) {
+  for (var needle of needles) {
+    if (haystack.indexOf(needle) === -1) {
+      return false;
+    }
+  }
+  return true;
+}
+```
+
+레스트 파라메터 배열변수의 값이 undefined 되는 경우는 절대 없고 값이 없는 경우 빈 배열이 된다.
+
+
+## spread
+https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Operators/Spread_operator
 http://www.datchley.name/es6-rest-spread-defaults-and-destructuring/
 https://medium.com/ecmascript-2015/default-rest-spread-f3ab0d2e0a5e
+
 ## Destructuring
+http://hacks.mozilla.or.kr/2015/09/es6-in-depth-destructuring/
 
 ## Object
 
+
+
+http://hacks.mozilla.or.kr/2015/08/es6-in-depth-rest-parameters-and-defaults/
+http://www.datchley.name/es6-rest-spread-defaults-and-destructuring/
+https://medium.com/ecmascript-2015/default-rest-spread-f3ab0d2e0a5e
