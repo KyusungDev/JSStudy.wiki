@@ -63,7 +63,7 @@ for (var [key, value] of phoneBookMap) {
 **기본적으로 `for-of` 구문은 Object를 대상으로 동작하지 않는다.**  
 `for-of` 구문도 내부적으로는 어떤 메소드를 반복 호출하는 방식으로 동작한다.  
 
-### for-of로 Object를 순회해보자.
+### for-of 구문으로 Object를 순회해보자.
 그렇다면, `for-of`로 Object가 순회 가능하도록 약속(protocol)을 정하면 Object를 순회할 수 있지 않을까?  
 약속을 정해보자.
 ```js
@@ -108,7 +108,7 @@ while (!$result.done) {
 ```
 Array, Map, Set이 `for-of` 구문으로 순회가 가능한것은 공통적으로 이터레이터(iterator) 메소드를 제공하기 때문이다.  
 
-- 이터러블 프로토콜 : [Symbol.iterator]() 를 구현
+- 이터러블 프로토콜 : `[Symbol.iterator]()` 를 구현
 - 이터레이터 프로토콜 : next()를 구현
 
 ## Default Parameter
@@ -246,10 +246,9 @@ let merged = Object.assign(base, src1, src2);
 let merged = { ...base, ...src1, ...src2 };
 //=> { a: 1, b: 3, c: 4 }
 ```
-
-- [spread 예제](https://goo.gl/mMYueB)
-
 spread 파라미터는 배열을 엘리먼트로 분리, 전개하고, rest 파라미터는 전개된 엘리먼트를 다시 배열에 설정한다.  
+  
+- [spread 예제](https://goo.gl/mMYueB)
 - [spread, rest 구분 예제](https://goo.gl/48W2ZH)
 
 ## Destructuring
@@ -295,10 +294,8 @@ console.log(nameB); // "Flexo"
 
 // 축약 문법 사용하기
 var { foo, bar } = { foo: "lorem", bar: "ipsum" };
-console.log(foo);
-// "lorem"
-console.log(bar);
-// "ipsum"
+console.log(foo); // "lorem"
+console.log(bar); // "ipsum"
 
 // 중첩된 디스트럭처링 패턴
 var complicatedObj = {
@@ -310,10 +307,9 @@ var complicatedObj = {
 
 var { arrayProp: [first, { second }] } = complicatedObj;
 
-console.log(first);
-// "Zapp"
-console.log(second);
-// "Brannigan"
+console.log(first); // "Zapp"
+console.log(second); // "Brannigan"
+
 ```
 
 - 이터레이션 프로토콜과 함께 사용하기
