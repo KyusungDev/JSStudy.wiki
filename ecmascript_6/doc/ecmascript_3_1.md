@@ -1,0 +1,127 @@
+## for-of 구문과 iterator
+
+**배열을 순회하는 방법**  
+```js
+// twenty years ago,
+for (var index = 0; index < myArray.length; index++) {
+  console.log(myArray[index]);
+}
+```
+
+```js
+// Since ES5
+myArray.forEach(function (value) {
+  console.log(value);
+});
+```
+
+forEach는 break나 return을 이용해 함수를 벗어날 수 없는 단점이 있다.  
+
+```js
+// for-in?
+for (var index in myArray) {    // 실제 상황에서는 사용하지 마세요
+  console.log(myArray[index]);
+}
+```
+
+`for-in` 구문은 배열 순회를 위해서 만들어진것이 아니다.
+- `index`에 할당되는 값은 숫자가 아니라 "1","2","3"과 같은 문자열이다.
+- 배열의 요소뿐만 아니라 추가된 확장 속성까지도 모두 순회한다.
+- 특정 환경에서는 루프의 순회 순서가 무작위다.
+
+### 개선을 위한 노력
+현존하는 수백만개의 웹 사이트가 `for-in` 구문을 사용하기 때문에 `for-in`을 고칠수 없었기에,  
+유일한 방법을 새로운 종류의 루프 문법을 추가하는 것 뿐이었다.  
+
+```js
+// for-of
+for (var value of myArray) {
+  console.log(value);
+}
+```
+
+- 문법적으로 가장 간결하다.
+- for-in의 단점을 모두 배제한다.
+- forEach() 구문과 달리, break, continue, return 구문과 함께 사용할 수 있다.
+- 배열의 요소들만 순회한다.
+- Map, Set과 같은 collection 객체를 순회할 수 있다.
+
+```js
+// Set iteration by for-of
+var uniqueWords = new Set(words);
+for (var word of uniqueWords) {
+  console.log(word);
+}
+```
+
+```js
+// Map iteration by for-of and destructuring
+for (var [key, value] of phoneBookMap) {
+  console.log(key + "'s phone number is: " + value);
+}
+```
+
+### for-of 구문으로 Object를 순회할 수 있을까?
+**기본적으로 `for-of` 구문은 Object를 대상으로 동작하지 않는다.**  
+`for-of` 구문도 내부적으로는 어떤 메소드를 반복 호출하는 방식으로 동작한다.  
+
+### for-of로 Object를 순회해보자.
+그렇다면, for-of로 Object가 순회 가능하도록 약속(protocol)을 정하면 Object를 순회할 수 있지 않을까?
+이제 약속을 정해보자.
+```js
+// Object에 순회가능한 프로토콜을 정해보자
+var foo = {
+  [Symbol.iterator]: () => ({
+    items: ['p', 'o', 'n', 'y', 'f', 'o', 'o'],
+    next: function next () {
+      return {
+        done: this.items.length === 0,
+        value: this.items.shift()
+      }
+    }
+  })
+}
+
+for (let pony of foo) {
+  console.log(pony)
+  // <- 'p'
+  // <- 'o'
+  // <- 'n'
+  // <- 'y'
+  // <- 'f'
+  // <- 'o'
+  // <- 'o'
+}
+```
+
+```js
+// for-of in depth
+for (VAR of ITERABLE) {
+  STATEMENTS
+}
+
+var $iterator = ITERABLE[Symbol.iterator]();
+var $result = $iterator.next();
+while (!$result.done) {
+  VAR = $result.value;
+  STATEMENTS
+  $result = $iterator.next();
+}
+```
+Array, Map, Set이 `for-of` 구문으로 순회가 가능한것은 공통적으로 이터레이터(iterator) 메소드를 제공하기 때문이다.  
+
+- 이터러블 프로토콜 : [Symbol.iterator]() 를 구현
+- 이터레이터 프로토콜 : next()를 구현
+
+### 참조
+- [ES6 In Depth: 이터레이터(iterator)와 for-of 루프 구문](http://hacks.mozilla.or.kr/2015/08/es6-in-depth-iterators-and-the-for-of-loop/)
+- [ES6 Iterators in Depth](https://ponyfoo.com/articles/es6-iterators-in-depth)
+
+## default, spread, rest
+http://hacks.mozilla.or.kr/2015/08/es6-in-depth-rest-parameters-and-defaults/
+http://www.datchley.name/es6-rest-spread-defaults-and-destructuring/
+https://medium.com/ecmascript-2015/default-rest-spread-f3ab0d2e0a5e
+## Destructuring
+
+## Object
+
