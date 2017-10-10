@@ -277,7 +277,7 @@ var [,,third] = ["foo", "bar", "baz"];
 console.log(third); // "baz"
 
 // rest operator를 사용해서 맨뒤 요소들을 다른 배열에 할당
-var [head, ...tail] = [1, 2, 3, 4]; // new Array(1, [2,3,4]);
+var [head, ...tail] = [1, 2, 3, 4]; // new Array(1,2,3,4);
 console.log(tail); // [2, 3, 4]
 ```
 
