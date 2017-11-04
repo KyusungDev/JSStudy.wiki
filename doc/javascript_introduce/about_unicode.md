@@ -48,8 +48,8 @@ UTF-8 인코딩은 유니코드 한 문자를 나타내기 위해 1Byte에서 4B
 출처: http://kkckc.tistory.com/55 [kkckc의 일상]
 
 ### UTF-8 인코딩
-UTF-8에서 한글을 사용하기 위해서는 세Byte가 필요하다.
-왜 세Byte가 필요할까?
+UTF-8에서 한글을 사용하기 위해서는 3Byte가 필요하다.
+왜 3Byte가 필요할까?
 
 유니코드 테이블에서 한글의 코드 범위는 `U+0800 ~ U+FFFF` 이다.  
 위 코드 범위를 UTF-8 형태로 변환한 표현은 `1110xxxx 10xxxxxx 10xxxxxx`이다.  
