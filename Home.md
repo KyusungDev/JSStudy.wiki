@@ -63,6 +63,9 @@
 **프런트엔드 개발 시작하기** (주우영 / 위키북스) 
 - [내용 정리](front_end_develoment_1)
 
+**자바스크립트 프로젝트북**
+- [내용 및 용어 정리](javascript_project_book)
+  
 **ECMAScript 6** (김영보 / 루비페이퍼)
 - [개요](ecmascript_1_1)
 - [Iteration, Spread, Destructuring, for-of](ecmascript_3_1)
