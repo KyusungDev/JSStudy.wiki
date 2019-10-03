@@ -126,7 +126,7 @@ HTTP 메시지는 서버와 클라이언트 간에 데이터가 교환되는 방
 > [MDN HTTP Messages](https://developer.mozilla.org/ko/docs/Web/HTTP/Messages)
 
 ### TCP/IP Layer
-![TCP/IP Layer](/assets/img/tcp_layer.png)
+![TCP/IP Layer](https://github.com/KyusungDev/kyusungdev.github.io/blob/1b8d2d5e65264cdb5d3813322db326e23fa81b82/assets/img/tcp_layer.png)
 
 ### Chromium XMLHttpRequest implement
 > [Chromium XMLHttpRequest](https://chromium.googlesource.com/chromium/blink.git/+/99b8c9800ac123eddc3e199088d22569c5294b22/Source/core/xml/XMLHttpRequest.h)
