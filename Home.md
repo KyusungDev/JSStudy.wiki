@@ -68,9 +68,14 @@
 - [Iteration, Spread, Destructuring, for-of](ecmascript_3_1)
 - [Object](ecmascript_4_1)
 
-**C++ 코딩의 기술
+**C++ 코딩의 기술**
 - [내용 요약](cplusplus_coding_techniques)
 
+**리팩토링**
+- [내용 요약 #1](java_refactoring_1)
+- [내용 요약 #2](java_refactoring_2)
+- [내용 요약 #3](java_refactoring_3)
+  
 ## 기타
 - [크롬 동적 디버깅](크롬_동적_디버깅)
 - [SOP, JSON](same_origin_policy)
